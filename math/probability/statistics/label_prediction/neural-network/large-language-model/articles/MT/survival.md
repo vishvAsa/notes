@@ -2,6 +2,19 @@
 title = "Survival"
 +++
 ## 2026
+### Non-math slop
+Source: [TW](https://x.com/blog_supplement/status/2126694789974257700)
+
+The AI productions in math, even if bloated or incomprehensible to humans, at least have a rigorous, formal validity-checking system. In contrast, in most other sciences, garbage-in, garbage-out still holds, and nicely presented slop is taken as a revelation (like in the religious landscape). There is little effort to ask if it is independently reachable and if the nuance is being lost. This is already beginning to have its impact in fields like biology and historical musings on this forum.
+
+### Predator reversal
+
+Source: [TW](https://x.com/blog_supplement/status/2126191850419560809)
+
+Until not long ago, our ancestors and close cousins were food for various animals: crocodiles, eagles, leopards, saber-toothed cats, hyenas and porcupines. Most of these actually hunted our lineage; some both scavenged and hunted (hyenas), and others scavenged the remains post-mortem (porcupines). These animals acted as accumulators, on account of which we have gleaned key insights into our ancestors whose remains might otherwise have been lost to destruction by nature. We have compiled a comprehensive table of this evidence below.
+
+From another perspective, we can place these animals in our proverbial shoes and the AIs in our shoes. Right into the Pleistocene, many of these animals had the upper hand, and we routinely became their food. That is how AIs are now. But as our brains grew, explosively driven intra-specific conflict, we became the cause of demise for many of these predators. We should consider the possibility that AIs might do that to us.
+
 ### Fermi paradox
 Source: [TW](https://x.com/blog_supplement/status/2124197974620119119)
 
