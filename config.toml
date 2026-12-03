@@ -18,6 +18,9 @@ disablePathToLower = true
   home = ["HTML", "RSS", "JSON", "CSV"]
   section = ["HTML", "RSS", "JSON"]
 
+[services.rss]
+  limit = 100
+
 [markup.goldmark.renderer]
    unsafe = true
 
