@@ -16,11 +16,27 @@ Model power increases with number of parameters.
 Ranked roughly in decreasing order of intelligence
 
 ### 1T+
-- **Claude Opus 4.6 Thinking / Opus 5.5 / Fable 5.1** (est. ≥1.5T–2T+ total MoE, undisclosed active).
+- **Claude Fable 5.2** (Anthropic, Nov 2026; parameters undisclosed; flagship reasoning model, $8/$40; 1M context / 128K output). Reported benchmarks: Vals Index 70.06%–71.31% (#1), AA Intelligence Index v5.0 64.8 (#1), Epoch Capabilities Index 173.4 (#1), Terminal-Bench 4.0 65.15% (#1 tied, Vals) / 67.6% (Anthropic), SWE-Bench Pro 93%, FrontierCode 2.0 49.1%, DeepSWE v1.1 74.3%.
+- **Claude Sonnet 5.5** (Anthropic, Sep 2026; parameters undisclosed; $2/$10; 1M context / 128K output). Reported benchmarks: Vals Index 69.45%–70.85% (#2), AA Intelligence Index v5.0 56, Terminal-Bench 4.0 64.14% (Vals) / 70.6% (Anthropic), Code Migration v1.1 86.88% (#1), Vibe Code Bench v1.1 92.39% (very high token usage at max effort).
+- **Claude Opus 4.6 Thinking / Opus 5.5 / Fable 5.1** (est. ≥1.5T–2T+ total MoE, undisclosed active; Opus 5.5: Vals Index 70.14%, Terminal-Bench 4.0 65.15% Vals, AA Intelligence Index v5.0 58–59).
 - **Gemini 4 Argon** (est. ≥1.2T+ total MoE, undisclosed active) - much better than DeepSeek 4.1 Flash on sanskrit OCR. Good with hyphenation.
 - **Gemini 4 Carbon** (est. ~1.0–1.2T+ total MoE, undisclosed active; speculative, unconfirmed).
 - **Gemini 4 Neon** (Google, Nov 2026; parameters undisclosed; optimized Gemini 4 reasoning model; 1M context). Reported benchmarks: Vals Index 70.87% (#2/42), SWE-sweep 12.8% (mini-SWE) / 39.0% (Antigravity), Terminal-Bench 4.1 60.5%, FrontierCode 2.0 46.2%.
 - **Gemini 4 Hydrogen** (Google, Nov 2026; parameters undisclosed; adapted from Gemini 4 Carbon for fast everyday coding/agentic work; 1M context). Reported benchmarks: Vals Index 68.49% (#6/37), Tax Agent Bench 52.30% (#1/85), Vals Finance Index 66.14% (#2/40), Terminal-Bench 4.0 54.04%.
+- **GPT-6.2 Astra** (OpenAI, Nov 2026; `gpt-6.2-astra`; parameters undisclosed; GPT-6.2 flagship; 1M context / 128K output). Reported benchmarks: Vals Index 67.66% (#7/40), Vals Science Index 68.44% (#1/27), Terminal-Bench-Science 71.43% (#1/47, Vals) / 77.1% (OpenAI), Terminal-Bench 4.0 63.13%, AA Intelligence Index v5.0 62, Epoch Capabilities Index 173 (#1 tied).
+- **GPT-6.2 Sol** (OpenAI, Nov 2026; `gpt-6.2-sol`; parameters undisclosed; GPT-6.2 everyday coding/agentic tier, $2/$10; 1.05M context / 128K output). Reported benchmarks: Vals Index 66.06% (#9/40), Vals Science Index 57.76%, Terminal-Bench-Science 58.57% (#3/47, Vals) / 68.0% (OpenAI), Terminal-Bench 4.0 60.61%, FrontierCode 2.0 43.8%, Agents' Last Exam v1.1 73.0%, AA Intelligence Index v5.0 57.3.
+- **GPT-6 Astra** (OpenAI, Sep 2026; `gpt-6-astra`; parameters undisclosed; initial GPT-6 flagship; 1.05M context / 128K output). Reported benchmarks: Vals Index 65.02%, Vals Science Index 65.09%, Terminal-Bench-Science 62.86% (Vals) / 68.1% (OpenAI), Terminal-Bench 4.0 59.60% (Vals), AA Intelligence Index v5.0 57.
+- **GPT-6.1 Sol** (OpenAI, Sep 2026; `gpt-6.1-sol`; parameters undisclosed; DevDay upgrade to GPT-6 Sol, $2/$10; 1.05M context / 128K output). Reported benchmarks: Vals Index 63.94%, Terminal-Bench 4.0 55.05% (Vals) / 58.18% (Codex), Terminal-Bench-Science 57.0%, FrontierCode 2.0 39.0%, Agents' Last Exam v1.1 72.5%, AA Intelligence Index v5.0 55.
+- **GPT-6 Sol** (OpenAI, Sep 2026; `gpt-6-sol`; parameters undisclosed; GPT-6 coding/agentic tier below GPT-6 Astra, roughly level with GPT-5.6 Sol at half the price; 1.05M context / 128K output). Reported benchmarks: Vals Index 62.6%, AA Intelligence Index v4.3 48, Terminal-Bench 2.1 83.15% (Vals), DeepSWE v1.1 68.8%, Agents' Last Exam 56.4%, GPQA Diamond 92.9%.
+- **GPT-5.6 Sol** (OpenAI, Jul 2026; `gpt-5.6-sol`; est. ~3.1T total MoE per Anpaure, undisclosed active; GPT-5.6 flagship; 1.05M context / 128K output). Reported benchmarks: Vals Index 63.71%, AA Intelligence Index v4.3 47.0, Terminal-Bench 2.1 88.8% (91.9% `ultra`) / 85.77% (Vals), DeepSWE v1.1 72.7%, SWE-bench Verified 96.20% (Vals), SWE-Bench Pro 64.6%, GPQA Diamond 94.6%.
+- **Kimi K3.1 Pro** (Moonshot AI, Oct 2026; open-weight 3T-class MoE; 1M context). Reported benchmarks: Vals Index 60.88%–62.52%, Terminal-Bench 4.0 63.64% (#4, Vals).
+- **GPT-5.5 Pro** (OpenAI, Apr 2026; `gpt-5.5-pro`; est. ~2.3T total MoE per Anpaure, undisclosed active; parallel test-time compute variant of GPT-5.5 for hardest reasoning/research; ~1.1M context / 128K output). Reported benchmarks: BrowseComp 90.1%, GPQA Diamond 91.2%.
+- **GPT-5.6 Terra** (OpenAI, Jul 2026; `gpt-5.6-terra`; est. ~2.1T total MoE per Anpaure, undisclosed active; balanced GPT-5.6 mid-tier at half Sol's price; 1.05M context / 128K output). Reported benchmarks: Vals Index 53.1%–56.54%, AA Intelligence Index v4.1 55.0, Terminal-Bench 2.1 87.4% (OpenAI) / 77.53% (Vals), DeepSWE v1.1 69.6%, SWE-Bench Pro 63.4%, SWE-bench Verified 95.4% (Vals).
+- **GPT-5.5 Thinking** (OpenAI, Apr 2026; ChatGPT reasoning surface of `gpt-5.5`; est. ~2.3T total MoE per Anpaure, undisclosed active; 1.05M context in API / 400K in Codex, 128K output). Reported benchmarks: AA Intelligence Index v4.3 38.4, Terminal-Bench 2.1 85.6% (OpenAI) / 79.4% (AA), DeepSWE v1.1 67.0%, SWE-Bench Pro 59.4%, ARC-AGI-2 85%.
+- **Grok 4.7** (SpaceXAI/xAI, Sep 2026; parameters undisclosed, larger base than Grok 4.6; $2/$6; 500K context). Reported benchmarks: Vals Index 56.53%–60.22%, AA Intelligence Index 46, Terminal-Bench 4.0 28.79% (Vals) / 37.6% (xAI), DeepSWE v1.1 71.0%–73%, CursorBench 4.0 46.3%, AA-Briefcase 1657 Elo.
+- **Grok 4.6** (SpaceXAI/xAI, Aug 2026; parameters undisclosed; $2/$6; 500K context). Reported benchmarks: Vals Index 55.03%–59.17%, AA Intelligence Index 44, Terminal-Bench 4.0 17.17% (Vals) / 20.3% (xAI), DeepSWE v1.1 65.2%–65.9%, GPQA Diamond 94.7%.
+- **Kimi K3** (Moonshot AI, Jul 2026; open-weight 2.8T total / 104B active MoE, KDA + Gated MLA; native vision; 1M context). Reported benchmarks: Vals Index 50.95% (v2.2) / 57.81% (Jul 2026), AA Intelligence Index v4.1 57.1, Terminal-Bench 2.1 88.3% (Kimi Code) / 80.90% (Vals), Terminal-Bench 4.0 17.17% (Vals), DeepSWE v1.1 67.5%, FrontierSWE 81.2%, GPQA Diamond 93.5%.
+- **GPT-5.6 Luna** (OpenAI, Jul 2026; `gpt-5.6-luna`; est. ~1.5T total MoE per Anpaure, undisclosed active; fast/low-cost GPT-5.6 tier; 1.05M context / 128K output). Reported benchmarks: AA Intelligence Index v4.1 51.2, Terminal-Bench 2.1 84.7% (OpenAI), DeepSWE v1.1 67.2%, SWE-Bench Pro 62.7%.
 - **Gemini 2.5** (Pro est. ~1.0–1.2T+ total MoE) was good with sanskrit hyphenation. Gemini 2.5 scored 72.4 on Sanskrit and 80.3 on Sanskrit-English code-mixed text.
 - **Mistral Large 3.5** (est. ~1.0–1.2T+ total MoE, undisclosed active).
 - **longcat 2.5 preview** (1.6T total / 48B active MoE) - were quite bad at sanskrit.
@@ -39,7 +55,7 @@ Ranked roughly in decreasing order of intelligence
 - **InclusionAI Ling 3.2 Flash Free** (`openrouter/inclusionai/ling-3.2-flash:free`): Ling 3.2 Flash; 560B total / 25B active MoE; 1M context (native multimodal).
 - **ling 3.1 flash free** (560B total / 25B active MoE) - were quite bad at sanskrit.
 - **Beam Free 202611** (Reflection Beam 1.0: 501B total / 23.4B active MoE) was worse with sanskrit commentary interleaving; made overcomplications in programming. Stupider, but not too bad.
-- **GPT-6.1 Terra** (proprietary mid-tier MoE, undisclosed parameters).
+- **GPT-6.1 Terra** (OpenAI, Oct 2026; `gpt-6.1-terra`; proprietary mid-tier MoE, undisclosed parameters; $1/$5; 1.05M context / 128K output). Reported benchmarks: Vals Index 60.47%, AA Intelligence Index v5.0 51, Terminal-Bench 4.0 49.49% (Vals) / 50.3% (OpenAI), Vibe Code Bench 84.0%.
 
 ### 200B+
 - **GLM 5.3 Flash** (320B total / 18B active MoE). Reported: SWE-bench Verified 92.0% (Mini-SWE-agent, Vals).
@@ -52,6 +68,7 @@ Ranked roughly in decreasing order of intelligence
 - **Stealth Glyph Cluster** (`stealth/glyph-cluster`): reasoning model for coding and long-context analysis via Vercel AI Gateway; parameters undisclosed, no credible public estimate; 256K context; prompts may be retained for training.
 
 ### Rest
+- **GPT-6 Luna** (OpenAI, Sep 2026; `gpt-6-luna`; parameters undisclosed; ultra-low-cost high-volume GPT-6 tier, $0.10/$0.50; 1.05M context / 128K output). Reported benchmarks: Vals Index 52.32%, Terminal-Bench 4.0 13.64% (Vals), AA Intelligence Index v5.0 28.
 - **GPT-OSS 120B** (`gpt-oss-120b-medium`: 116.8B total / 5.1B active MoE).
 - **NVIDIA Nemotron 3.5 Super VL** (`nvidia/nemotron-3.5-super-vl:free`): 12B active / 120B total multimodal MoE; 1M context. Trial use only — no personal/confidential data. Free in Kilo.
 - **Junie Lite** (Qwen 3.6: 27B dense).
