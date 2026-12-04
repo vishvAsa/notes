@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout master scaffold
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: master
           submodules: false
@@ -23,7 +23,7 @@ jobs:
           git submodule update --init --depth 1 -- themes
           mkdir -p content static
       - name: Checkout PR content
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: _pr_content
           fetch-depth: 2
@@ -49,7 +49,7 @@ jobs:
           done <<< "$CHANGED"
           echo "Copied $COUNT file(s) to content/"
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: "0.170.1"
       - name: Build changed content files
