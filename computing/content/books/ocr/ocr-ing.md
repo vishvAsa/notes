@@ -20,7 +20,7 @@ LLMs can "read" images via the exact same tokens that they use for texts. This i
 ### Software
 Desktop/ web based,  in roughly decreasing order of popularity
 
-See [vision OCR model comparison](../comparison) for measured CER on Sanskrit, mixed English+Indic, Tamil and Kannada scans.
+See [vision OCR model comparison](https://sanskrit-coders.github.io/llm-eval/ocr/comparison/) for measured CER on Sanskrit, mixed English+Indic, Tamil and Kannada scans.
 
 - [sansar-ocr](https://huggingface.co/MuseMesh/sansar-ocr-2b) Small enough that it can run locally, qwen 3.5.
 - [sanskrit ocr](https://ocr.sanskritdictionary.com/) which uses gdrive api
