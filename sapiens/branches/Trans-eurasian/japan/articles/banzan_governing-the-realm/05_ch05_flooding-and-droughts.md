@@ -1,0 +1,104 @@
++++
+title = "Chapter 5: Eliminating Anxieties over Flooding and Relieving Droughts"
+proofreader = ["Gemini 4 Hydrogen"]
++++
+
+[[P130]]
+
+## 5. Eliminating Anxieties over Flooding and Relieving Droughts
+
+Someone asked, “How can we make reservoirs conform to the lay of the land so that flood damage is prevented?”
+
+Banzan replied, “Crudely put, reservoir construction in the provinces nowadays is as ineffective as shooing flies away from rice. This is because reservoirs are poorly adapted to present-day geographic circumstances. Although it is said that the eternal way[^1] holds that mountain forests should be luxuriant and rivers should flow deeply, realization of the eternal way will be difficult unless the shogun is truly intent on implementing the great way and enacting compassionate government. Even if the shogun sought to enact a plan for realizing the eternal way through compassionate government, it would still take at least fifty to sixty years before the results were apparent. However, once plans for realizing the eternal way are made, within fifty to sixty years anxieties over flooding should have subsided.
+
+[^1]: Banzan’s reference to “the eternal way” (eikyū no michi) might be an allusion to a classical text, but it remains unidentified.
+
+“Those who seek to make reservoirs conform to the lay of the land must first examine and understand the geographic contours of the rivers in the various provinces. Mapping this out will be challenging. However, if a start is made at the Yodo River in Osaka, might it not serve as a model for dealing with rivers in the various domains? But to do this, first there must be a commitment to compassionate government. As things stand at present, the unruly flows of our rivers and misguided efforts to build up riverbanks are simply bringing grief to many people.
+
+[[P131]]
+
+“Taira Kiyomori (1118–1181) sacrificed over a dozen people as ‘human piers’ in trying to build an island,[^2] but only ended up causing suffering for people hundreds of years thereafter. Later generations did not follow his example as such, but surely people are still being sacrificed as human piers when hundreds even thousands are reduced to vagrancy because the productive capacity of their farmlands has been lost due to flooding, ultimately leading to hunger and starvation. Things might seem to go well, but success [in providing for the well-being of the people] has not been achieved. And how on earth can any ordinary person with only limited knowledge of things grasp the geographic principles of a particular time, place, and circumstance?
+
+[^2]: According to the Heike monogatari, Kiyomori initiated construction of an artificial island, Tsukishima, off the coast of Fukuhara to facilitate commerce. Following setbacks due to harsh weather, human sacrifices to appease the gods were considered. Instead, however, boulders with Buddhist texts inscribed on them were used as foundation stones for the island. Roberta Strippoli, Dancer, Nun, Ghost, Goddess (Leiden: Brill, 2018), p. 107. Nevertheless, presumably as part of the apocryphal tradition vilifying Kiyomori, it was said that he sacrificed people as “human piers” for his artificial island.
+
+“In the past someone asked me, ‘Fields that for the last thirty years have produced over 30,000 koku of rice annually recently fell victim to floods, ending up as swampland. We calculated that by draining water into the sea, the old fields producing 30,000 koku could be recovered and, additionally, new land producing another 30,000 koku could be gained. New drainage banks needed for draining the water will require use of approximately 10,000 koku of land from the old fields. However, if 10,000 were sacrificed to gain 60,000 koku, this would support a large number of people. Wouldn’t that be for the best?’
+
+“I replied that it seems advantageous to sacrifice 10,000 koku to gain 60,000. After all, those who might otherwise have ended up living on swampland would have become vagrants and starved to death. On the other hand, some of them might have remained to eke out a living. And if they had been able to recover their former lands, they would have been very happy about that. Since this happened years ago, those who could not even recover their lands will not be so upset. However, the men, women, and children who once lived on good farmland producing that 10,000 koku which was sacrificed to gain 60,000 koku probably would have numbered over 1,000 today. It is tragic that along the way many of them were reduced to vagrancy and starvation, having suddenly lost their homes and lands for the sake of building river drainage banks to recover other lands for other people. Regardless of the gain of 60,000 koku resulting from the sacrifice of 10,000 koku, a compassionate person would not have done this.
+
+[[P132]]
+
+“There is a far better solution than requiring such a sacrifice. Every time there is extensive rain and flooding, some provinces lose around 150,000 koku. In addition to that, old farmland capable of producing approximately 50,000 koku might end up as swampland. There are construction projects which, if undertaken, could drain the swampland so that the loss of 150,000 koku would be avoided, but in the process 10,000–20,000 koku of superior farmland would have to be sacrificed. Along the way, there would also be a tragic sacrifice of one or two thousand human piers. But no one wants to acknowledge the human loss.
+
+“However, if this project were based on compassionate government, the human sacrifice would have to be addressed. If 50,000 koku of submerged superior land could be recovered, in the short-term that would mean recovering at least half of the annual land taxes on it. On the other hand, if the taxes on 10,000 koku of this recovered land were returned so that people who lost land were provided some of the newly recovered land along with temporary tax exemptions for constructing homes, reestablishing rice fields, and growing crops, then they would be glad that their former land had been used for the project. Even if discussed simply in terms of profit, the shogunate would gain 40 percent of the 50,000 koku. On top of that, if the loss to flooding of land that once produced 140,000–150,000 koku were prevented, the amount of rice gained by all, above and below, would be difficult to calculate.
+
+“Those who simply follow practices from past generations do not realize that compassionate government could indeed be implemented in this way. Yet even when measures based on compassionate government are discussed, shogunal officials are not of the same mind about them. As a result, the case for compassionate government never reaches those at the top.
+
+“Nevertheless, if inundated areas were drained and floodwaters kept back with dikes, and if all this were done well, not even 10,000 koku of old land would have to be lost. However, when new fields below the swamplands are developed, many of the older fields are lost in the process. Opening a lot of new fields by sacrificing the old is not good for the domains. In fact, it would be better if the new fields were not opened. If the projects that domains undertake to manage river waters are based on compassionate government, then rice lands will not need to be lost to flooding and people will not have to worry about losing their homes.
+
+[[P133]]
+
+“In a western province [Okayama], a castle stood just downstream from a large river. Below the castle were the residences of samurai and townspeople. Every so often there was flooding that devastated these homes. Because the riverbed grew higher and higher, people feared that more flooding would result in more people drowning. Samurai and townspeople were all worried about the destruction that might result from the river’s currents.
+
+“So, I taught them how to ward off the river. My instructions were not entirely acted upon, but because they were followed for the most part even after several flooding rains the homes below the castle were not damaged. Seeing these results, would not a clever person take heed of my approach to managing river flooding? The conventional wisdom on riverbank construction is very much at odds with my approach. While things might go well occasionally, unless efforts at flood prevention are based on compassionate government, they will not be fully successful.”
+
+Someone asked, “What about drought preparations?”
+
+Banzan replied, “Even when there are large retention ponds nearby, drought preparations will be difficult to implement in drought-prone areas unless they are grounded in compassionate government. In drought-stricken areas in western provinces [i.e., Okayama], many large retention ponds have been constructed. Because compassionate government informed their construction, they have been effective. Even after thirty years, there have still not been any losses resulting from frequent droughts. Nor have there been breaches in the riverbanks, despite floodwaters. Yet even when retention ponds are built in suitable areas, if constructed poorly then floodwaters will break down their banks and ancient fields below will be reduced to perpetual wastelands. This is indeed a grave matter.
+
+“I will outline the gist of my approach to constructing retention ponds here. When the banks hold like mountains of firmly packed earth and the pond-bed follows the natural flow of water, regardless of rain and floodwaters, the banks will not burst. First, find a low spot in the ground to serve as the pond’s bed. Around a deep cavity wherein water tends to collect, the foundations should be laid. If gravel is on the top layer of ground there, make sure that there is solid earth underneath. Excavate the gravel down to the solid earth. Then bring more solid earth from nearby and pack it where the gravel had been, at the bottom of what will be the pond. Above that, build the banks of the new pond. Although the spot had not previously held water, from hundreds of yards inland water will flow down and collect there. That is because the banks will stop any water that previously flowed past that area. Accordingly, you can add piping so that when needed the pond’s water can be channeled to irrigate fields.
+
+[[P134]]
+
+“When building a retention pond by a dry, rocky river, the bed will often consist of a sheet of stones. Excavate the stones completely until you hit solid earth and then do as before. In most cases, if you think you need a 60-foot-wide dike, you should make it 120 feet wide. Because most people construct retention ponds by running a measuring rope across the width of the proposed dike from so-many feet to so-many feet, at a height of so-many feet, and then calculating the amount of labor and earth required to build it, the resulting dikes are not strong.
+
+“For strong dikes, it is best to measure the earth to be excavated, from so-many feet to so-many feet, and so-many feet deep, next calculate how many men and how much earth will be needed, and then pack the earth atop the dike solidly without letting it get too high. From the middle of the dike, measure its thickness, depositing earth on one side, and then the other side. Next have workers pound and compress the earth hard with hoes, as other workers remove stones, bamboo, wood, and reeds from the earth being packed. This is necessary because if anything is mixed in with the earth, the dike will be weak. Then, as the ground is leveled off, have some earth from the east side piled on the west side, and that from the west side piled on the east. If each worker adds more than his share of the earth needed, the embankment should naturally end up as strong as a mountain.
+
+“Generally, if the construction requires 30,000 men, you should plan on 90,000 to 100,000. Otherwise, the result will not be strong. Also, the workers should be employed lightly. Each man should receive, for one day’s labor, at least three portions of rice. They should begin work at 8 in the morning and continue until 4 in the afternoon, with a two-hour rest in between. This is one expression of compassionate government. Another group of workers should cut the stones at both ends of the embankment to help form a stream for excess water to flow down. If a mountain juts out nearby, it is best to cut a stream for water to flow around it. This is the gist of how to build a retention pond.”
+
+Question: “This is all fine and good, but such projects require an extraordinary number of workers. Will the labor required not be contrary to people’s sentiments these days?”
+
+[[P135]]
+
+Banzan replied, “Construction of retention ponds that I have previously supervised requiring 100,000 days’ labor could have been built makeshift with 30,000 days’ labor. However, within a decade, repeated breaks would have occurred, requiring many more workers for repairs. Moreover, below the retention ponds, rice fields would have been lost had breaks occurred. The retention ponds that I have supervised using sufficient numbers of workers have never failed even though they were constructed over thirty years ago. So, construction costs for retention ponds should be weighed in light of such benefits and losses.
+
+“Although I have supervised construction of many large retention ponds and from years past worked with various magistrates in the building process, I have never worried that the dikes built would fail when heavy rains brought powerful flows down from remote mountain valleys, reducing the rice fields below, with a total yield of 3,000–5,000 koku, to an eternal wasteland. Unless we build retention ponds so that they will not break, regardless of, as noted, the sentiments of the people today, then decades later people will fall victims to droughts resulting in hardships for the samurai and people at large. After overseeing retention pond construction, I have allowed the magistrates to proceed as they see fit. Since that time, over thirty years have passed and there has been no drought damage. I give the magistrates praise for that achievement.
+
+“It is possible to end the droughts and floods that have damaged Yamato Province and to redevelop abandoned lands in Kawachi Province. However, I would not propose that we attempt to do so until there are adequate resources providing for compassionate government in the process because otherwise the common people adversely affected would probably deem me a criminal.[^3] Yet when compassionate government is administered without delay, prevention of floods and droughts will contribute first and foremost to wealth for all. But given the present circumstances wherein there are no resources for implementing these initiatives in accordance with compassionate government, if old wastelands in Kawachi were redeveloped, it would only lead to greater distress and poverty for samurai and the common people.
+
+[^3]: Mencius 6B/7, pp. 48–49.
+
+“An analogy might be helpful. If you want to offer a padded robe to someone who has fallen into a river and lost their clothes, it would be best to get them out first, dry them off with a light robe, and then give them the padded one. If the person in distress were to put on the padded robe while still in the river, it would become heavy with water and might cause them to drown. Similarly, compassionate government should first ensure that samurai and common people have enough to repay their debts and live within their means, without having to sell their rice to do so.”
+
+[[P136]]
+
+Someone asked, “If rice were used as a form of currency, why should samurai and the common people not sell it?”
+
+Banzan replied, “There are some problems related to their doing so. However, they should be easy enough to resolve.”
+
+Someone asked, “Since the population has become sizable, should people grow cotton in their rice fields? Cotton is easier for farmers to grow than rice. If cotton is not grown, would its price not rise and the common people end up freezing? And if farmers stopped growing cotton and simply grew rice, would they not increasingly fall short in paying their annual tribute.”
+
+Banzan replied, “As sumptuary laws have changed, even those who are above the samurai have been wearing cotton. And because wealthy peasants, artisans, and merchants wear cotton as well, even more is grown. As more cotton is grown, tribute payments have become easier to pay. Yet tribute rates have also increased so that ultimately growing more cotton is not helping people. Even though samurai with fiefs receive more due to higher tribute rates, because the price of rice is lower, their lives are worse than in the past when the tribute rate was lower.
+
+“Simply by putting a stop to cotton cultivation and slightly reducing the tribute rate, compassionate government could provide, without obstacles, many financial benefits for samurai. Within ten years, debts of the various daimyō lords and their retainers could be paid off entirely. Along the way, cotton garments worn by those above samurai would become a wasteful expense. Humble sorts who only wear a little cotton, decorated with colored paper and combined with straw matting, would still fare well enough, even if cotton production were curtailed.
+
+“Until fifty years ago, samurai and those above wore figured satin, silk crepe, silk gauze, and smooth silk. Even young samurai wore silk and pongee. Each wore garments according to their ranks. And those of middle and lower standing who served samurai wore pongee silk. At that time, no one was squandering their resources and falling heavily into debt as have so many today.
+
+[[P137]]
+
+“If government measures can revive things as they were in the past, then even without growing cotton in rice fields, cotton might be produced in sufficient quantities and the commoners below would lack nothing. Moreover, wealthy commoners would wear, as they did in the past, jackets appropriate to their station. Wealthy peasants and townspeople might even dress more handsomely than lower-level samurai, wearing garments such as silk robes.
+
+“High and low should be distinguished by the color of their clothing, not by whether it is expensive. Because there are many important matters that must be discussed first, Chinese and Japanese textiles can be addressed later.”
+
+Someone asked, “If saké breweries were closed, society would surely feel the loss. If the saké industry were lost, what would be the consequences?”
+
+Banzan replied, “There is an approach that neither adversely affects society nor causes trouble for the saké houses. When rice is used as currency, even saké will be sold for rice. Rice would be used to pay for household needs. Excess rice could be used to make saké. If rice were no longer shipped off to be sold far and wide, there would be no loss of it at sea nor theft of it when transported by land. When saké is not shipped from different places but instead is made in each locality, there would be less produced. When the waste in brewing saké is eliminated, even without prohibiting saké, there would be no hardship on anyone. If we are to prepare for defense against the northern barbarians and store rice to guard against famine, then it might be necessary to forbid production of saké for a year or two.”
+
+Someone asked, “Tobacco is very profitable. But if growing tobacco were forbidden for the sake of growing rice, the resulting crop yield might not be sufficient to pay the annual tribute tax on land and meet people’s living expenses. What do you propose on this count?”
+
+Banzan replied, “This is a difficult matter to address right now. Later, circumstances calling for abolition of tobacco growing will probably arise on their own. When the granaries of the shogunal authorities and the various daimyō lords are overflowing with rice and grain and tobacco itself is not widely used, growing tobacco can be prohibited. Allowing tax-exempt rice to be grown instead of tobacco, at least for a while, will ease the transition. Even if rice were taxed at only one-tenth, the end of tobacco growing could still be achieved.
+
+[[P138]]
+
+“In addition to those who shred tobacco, there are many others who earn a living by making utensils used in smoking. Once the realm has grown wealthy, there will be a census of households and rice stipends will be allocated for those who formerly worked in the tobacco industry, at least until they have taken up other work. The same approach should be used in dealing with the foreign cakes industry.
+
+“Using unhulled rice to pay tribute and as a form of currency will not only eliminate the waste of rice occurring now, it will make an extraordinary contribution to people’s diets. Minor obstacles might appear along the way, but they should be easy to resolve. Eliminating the loss of rice in shipping can be easily achieved once the shogun truly aspires to end it. This must be addressed.”
