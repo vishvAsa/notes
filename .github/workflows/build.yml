@@ -90,11 +90,17 @@ jobs:
         # swap the kernel OOM-kills pagefind ("operation was canceled") or the
         # box thrashes until "runner lost communication".
         run: |
-          sudo fallocate -l 16G /swapfile-pagefind || sudo dd if=/dev/zero of=/swapfile-pagefind bs=1M count=16384
-          sudo chmod 600 /swapfile-pagefind
-          sudo mkswap /swapfile-pagefind
-          sudo swapon /swapfile-pagefind
+          # Best-effort swap for pagefind's ~17 GB peak RSS on 15 GB runners.
+          # Must never fail the build: if the disk is too full for a swapfile,
+          # pagefind tries its luck in RAM (small sites fit without swap).
+          if sudo fallocate -l 16G /swapfile-pagefind 2>/dev/null || sudo fallocate -l 8G /swapfile-pagefind 2>/dev/null; then
+            sudo chmod 600 /swapfile-pagefind && sudo mkswap /swapfile-pagefind && sudo swapon /swapfile-pagefind || echo "WARNING: swap setup failed, continuing without extra swap"
+          else
+            echo "WARNING: no room for a swapfile, continuing without extra swap"
+            rm -f /swapfile-pagefind
+          fi
           free -h
+          df -h /
       - name: Build pagefind search index
         id: build_index
         if: steps.deploy.conclusion == 'success'
