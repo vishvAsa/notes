@@ -61,7 +61,30 @@ jobs:
       - name: Clean build_github directory
         id: clean_build
         if: steps.setup_hugo.conclusion == 'success'
-        run: rm -rf build_github
+        run: |
+          rm -rf build_github
+          mkdir -p build_github
+          # Retain the previously deployed search index as a fallback: if the
+          # fresh pagefind run below fails, Deploy #1 still ships a working
+          # (if slightly stale) index instead of none at all. Hugo does not
+          # clean publishDir, so this survives the build below.
+          if [ ! -d build_github/pagefind ] && [ "${{ github.event_name }}" != "pull_request" ]; then
+            rm -rf /tmp/prev_pages
+            if git clone --depth 1 --filter=blob:none --sparse --no-checkout --no-single-branch "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" /tmp/prev_pages 2>/dev/null; then
+              cd /tmp/prev_pages
+              git sparse-checkout set pagefind 2>/dev/null || true
+              if git checkout gh-pages 2>/dev/null && [ -d pagefind ]; then
+                cp -r pagefind "$GITHUB_WORKSPACE/build_github/pagefind"
+                echo "restored previous index:"
+                du -sh "$GITHUB_WORKSPACE/build_github/pagefind"
+              else
+                echo "no previous pagefind index found; continuing without fallback"
+              fi
+              cd "$GITHUB_WORKSPACE"
+            else
+              echo "could not fetch previous deploy (first build?); continuing without fallback index"
+            fi
+          fi
       - name: Build hugo site pages
         id: hugo_build
         if: steps.clean_build.conclusion == 'success'
