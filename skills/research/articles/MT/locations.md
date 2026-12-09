@@ -2,6 +2,11 @@
 title = "Locations"
 +++
 
+## kumbhakoNa vs EU
+Source: [TW](https://x.com/blog_supplement/status/2130530409440051518)
+
+In a way it is a tragedy that S. Ramanujan was born in kumbhaghoNa or it was tragedy that the kumbhaghoNa of his age was unable to support his intellect. Had he been born in Germany, would he have done better? Maybe. Had he been born in UK, would he have done better? Quite probably yes. I suspect that, in that case, he would have shone not just in mathematics but also in science -- likely physics or astronomy. That, in a nutshell, captures what the Hindu nation had come to be.
+
 ## India 2026
 Source: [TW](https://x.com/blog_supplement/status/2085234921631633814)
 

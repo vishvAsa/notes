@@ -8,7 +8,9 @@ title = "Survival"
 Source: [TW](https://x.com/blog_supplement/status/2128306636355694670)
 
 
-"There would be plenty to do in trying, say, to keep one’s intelligence up to the standard set by the machines, for it seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. At some stage therefore we should have to expect the machines to take control, in the way that is mentioned in Samuel Butler’s Erewhon." - Alan Turing 1951 😮
+> "There would be plenty to do in trying, say, to keep one’s intelligence up to the standard set by the machines, for it seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. At some stage therefore we should have to expect the machines to take control, in the way that is mentioned in Samuel Butler’s Erewhon." - Alan Turing 1951 😮
+
+Predicting the deep future requires a quality which we call "tattvAvesha". When Alan Turing was still programming in binary, he could prognosticate what would happen exactly 75 years later. That's an example of tattvAvesha. Most people don't have such a capacity, even in fields that they have studied by the book.
 
 ### Non-math slop
 Source: [TW](https://x.com/blog_supplement/status/2126694789974257700)

@@ -2,6 +2,32 @@
 title = "Problem solving"
 +++
 
+## Projection from Platonic realm
+Source: [TW](https://x.com/blog_supplement/status/2130547058817863846)
+
+
+I have come to believe that the utter demolition of the castles of mathematics, especially in higher arithmetic (like the Riemann hypothesis, Ramanujan's $\tau(n)$ and the abc conjecture), has profound philosophical implications. The superhuman intelligence has apprehended a structure that Ramanujan (IMO), André Weil, Langlands (through his Correspondence), and Grothendieck probably caught glimpses of. Thus, the ordinary integers that are so familiar to us from counting are the shadow of that deeper geometric object that only the AI can currently penetrate. 
+
+Thus, one can imagine a higher-dimensional geometric object living "upstairs" in a Platonic realm. That object is projected down onto a lower realm as a "flat shadow" in the form of the counting numbers and the peculiarly distributed primes that are related to the $\zeta$ function.  In this shadow realm, problems like the Riemann Hypothesis, Ramanujan's $\tau(n)$ and $\abc$ look like impossible, isolated mysteries. But once you apprehend the structure "upstairs" in the Platonic realm, they become natural statements about symmetry, intersections, and curvature. Thus, it almost seems as if once an intelligence wanders into that structure, multiple conjectures collapse together as corollaries of the same shape.
+
+The ruthless march of the AIs over the past 3 years made me wonder about the survivability of Platonism (in the broad sense, including its Hindu variations), which forms the philosophical foundation of my thought. However, the shattering of human mathematics by the AIs seems to me a win for Platonism. The AI stumbled onto a hidden structure that simultaneously resolves numerous mighty conjectures, reinforcing the sense that mathematical objects are shadows of a deeper interconnected reality waiting to be uncovered, existing in that Platonic realm. That is why we believe Ramanujan was tapping into the realm: both a solitary mathematical explorer in kumbhaghoNa and a silicon brain in 2026 land on the same structure in the pure realm.
+
+It is indeed a great unification, a foundational theory of mathematics that is still beyond the humans, but in terms of its effects on math, I suspect it is like Chingiz Khan exploding out of Mongolia.
+
+## Turkish attack
+Source: [TW](https://x.com/blog_supplement/status/2130547537346191864)
+
+
+That Turkish chap using AI to demolish the mathematical fortresses reminds one of the Hungarian cannons being used by the Osman sultan to reduce the Byzantine strongholds.
+
+## ABC conjecture
+Source: [TW](https://x.com/blog_supplement/status/2130156839539019937)
+
+
+The abc conjecture is another of those frontier problems that can be understood when you are in school but has defied human mathematicians, barring the unconfirmed claim of that strange Japanese guy. It falling to AI makes one wonder if that guy had been the last human to get to the great unknown, or if he was just blowing up smoke.
+
+Whatever the case, we are in a situation where the castle of mathematics has come against the cannon.
+
 ## Navier-Stokes
 Source: [TW](https://x.com/blog_supplement/status/2097515452758978674)
 

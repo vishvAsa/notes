@@ -50,6 +50,13 @@ Post tax retirement savings (not taxed on withdrawal) - Roth IRA. No US tax on a
 
 So, move regular IRA to roth IRA before dying! +++(5)+++
 
+### Foreign account
+#### Kid
+Banks collect SSN to comply with FATCA. [TW](https://meta.ai/share/c/dlnMuu9pIe)
+
+- Interest income over $1,350: Must file a US return.
+- Account value over 10k$ - fust file FBAR, FinCEN Form 114.
+
 ## Non resident (both by visa and tax purpose test) aliens 
 - General flat rate (even divideds)- 30%
 - US India tax treaty - [IRS site](https://www.irs.gov/pub/irs-trty/india.pdf).
