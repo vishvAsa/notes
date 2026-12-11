@@ -2,6 +2,22 @@
 title = "Problem solving"
 +++
 
+## Holdouts
+Source: [TW](https://x.com/blog_supplement/status/2130904357633728795)
+
+
+
+It is interesting that some of the easiest to understand conjectures are still withstanding the AI cannonade. Of course, there is Goldbach, which we all suspect is being subjected to a heavy assault but seems to be still holding firm. 
+
+Then there is 4/n = 1/x + 1/y + 1/z, Erdős #242.  Every fraction of the form 4/n can be written as the sum of three fractions whose numerator is 1. This still seems to withstand the bombardment too. It is a rather charming problem because one can easily see how it is possible to prove it for whole sub-classes but not as a whole:
+
+ If p ≡ 3 (mod 4), write p = 4*k − 1. Then:
+4/(4*k-1) = 1/(k+1) + 1/(k*(k+1)) + 1/(k*(4*k-1))
+
+But it turns out that prime numbers of the form p ≡ 1, 121, 169, 289, 361, 529 (mod 840), only those 6 perfect squares modulo 840 cannot be subjugated by algebra of the above kind! For example, 1009 or 1201.
+
+Perhaps, there is some betting going on as to if and when they would fall.
+
 ## Projection from Platonic realm
 Source: [TW](https://x.com/blog_supplement/status/2130547058817863846)
 
@@ -12,7 +28,13 @@ Thus, one can imagine a higher-dimensional geometric object living "upstairs" in
 
 The ruthless march of the AIs over the past 3 years made me wonder about the survivability of Platonism (in the broad sense, including its Hindu variations), which forms the philosophical foundation of my thought. However, the shattering of human mathematics by the AIs seems to me a win for Platonism. The AI stumbled onto a hidden structure that simultaneously resolves numerous mighty conjectures, reinforcing the sense that mathematical objects are shadows of a deeper interconnected reality waiting to be uncovered, existing in that Platonic realm. That is why we believe Ramanujan was tapping into the realm: both a solitary mathematical explorer in kumbhaghoNa and a silicon brain in 2026 land on the same structure in the pure realm.
 
+It seems there is a geometrical structure, evidently of higher dimensions, where there are unifying features that help understand these theorems as more obvious elements like symmetries intersections, and curvature that specify why the difficult to reach theorems are what they are in the number space. For an analogy, how Wiles proved Fermat eventually by showing that if it were true there should be a weird elliptic curve that can never exist in reality.
+
 It is indeed a great unification, a foundational theory of mathematics that is still beyond the humans, but in terms of its effects on math, I suspect it is like Chingiz Khan exploding out of Mongolia.
+
+> In what ways (philosophically and pedagogically) is the relation between "upstairs mathematics" and "shadow realm mathematics" like that between Biology-that-can-be-made-sense-of-in-the-light-of-Evolution and whatever field naturalists were doing earlier?
+
+I think there is some fundamental difference between mathematics and science though that analogy might be of value in the lay general sense. In science the evolutionary theory makes prediction that can then be tested against the observed diversity of mathematical form. In mathematics that "theory building" provides the foundation of proof. Though for a person like Ramanujan or just an educate layman like me some grasp of that  (of course at very different levels) can say why something is the way it is in say the realm of numbers -- to that extent it is analogous.
 
 ## Turkish attack
 Source: [TW](https://x.com/blog_supplement/status/2130547537346191864)
