@@ -6,6 +6,7 @@ title = "vajr"
 - maths, comics in english (**nAgaratnA**)
 - telugu (**सुप्रत्ययः**)
 - कर्णाटक-कण्ठ-सङ्गीतम् (**स्नेहश्री**, **राजलक्ष्मी**)
+- कर्णाटक-सङ्गीतम् - Violin (**राजलक्ष्मी**)
 - भरत-नृत्तम् - **अनूषा** 
 - परवस्तु-सामानि (**विश्वसः**)
 - वेदाध्ययनम् - (**प्रदीप-सिंहः**)
@@ -23,6 +24,9 @@ title = "vajr"
 Class and ritual timings give structure.
 
 Rituals - tarpaNa, brahmayajna, sandhyAvandana, ijyA, japa, sandhyAvandana, samidAdhAna
+
+## 2026-12
+- Started violin classes in Supr's place.
 
 ## 2026-10
 - Started telugu from supr

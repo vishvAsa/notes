@@ -17,6 +17,11 @@ As the year progresses, one is expected to pay tax. Paying at the end of the yea
 
 Advance tax schedule: [here](https://cleartax.in/s/interest-imposed-by-income-tax-department-under-section-234c).
 
+### Interest on private loans / mortgages (recipient side)
+- Declare gross interest received/accrued in Schedule OS (Other Sources) — the return has **no borrower-PAN field**; the borrower's PAN card copy is not needed to file.
+- TDS under Sec. 194A (10%, above ₹5,000/yr) is on the *borrower*: individuals/HUFs **not liable to tax audit u/s 44AB are exempt** from deducting; audit-liable individuals must deduct. If TDS is deducted, the deductor needs the *recipient's* PAN (Sec. 206AA: 20% without PAN) and issues Form 16A; claim credit via 26AS/AIS.
+- If no TDS, pay advance tax on the interest yourself. Keep the loan/mortgage deed + bank-transfer trail as source evidence (no cash interest — Sec. 269SS/269T prohibit cash loans/repayments ≥ ₹20,000).
+
 ## Capital gains
 Sec. 195
 

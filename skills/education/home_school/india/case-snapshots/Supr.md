@@ -5,11 +5,11 @@ title = "Supr"
 ## Current classes
 - Geometry (self)
 - Elementary Algebra (self)
-- Carl Sagan's Cosmos (self + gemini + occassional YT episodes)
+- The Cartoon Guide to Chemistry (Larry Gonick, Craig Criddle) + Real Chemistry Experiments (Edward P. Zovinka) - in parallel (self)
 - history, misc topics (विश्वसः)
 - Science (श्रुतिः)
 - कर्णाटक-कण्ठ-सङ्गीतम् (**स्नेहश्री**, **राजलक्ष्मी**)
-- कर्णाटक-सङ्गीतम् - Violin (**राजलक्ष्मी**)
+- Piano (self)
 - भरत-नृत्यम् (अनूषा)
 - Spanish - daily 5 min (duolingo)
 - Portuguese - daily 5 min (duolingo)
@@ -26,11 +26,21 @@ title = "Supr"
 - kannaDa, english reading (श्रुतिः)
 - Goodreads [here](https://www.goodreads.com/review/list/184092601?shelf=read)
 - Taekwondo (**Iban-Jhop**) up to green belt
+- कर्णाटक-सङ्गीतम् - Violin (**राजलक्ष्मी**)
 
 ## Routine
 Class and ritual timings give structure.
 
 Rituals - tarpaNa, brahmayajna, sandhyAvandana, ijyA, japa, sandhyAvandana, samidAdhAna
+
+## 2026-12
+- Stopped violin classes - could practice new pieces by reading notes; wanted piano.
+- Started piano by himself - decent.
+- Finished Cosmos.
+- Started The Cartoon Guide to Chemistry (Larry Gonick, Craig Criddle) and Real Chemistry Experiments (Edward P. Zovinka) in parallel.
+- Bought Pegasus 76700 Reflector Telescope.
+- After 2 weeks, finder scope aligned - could point scope properly then.
+- Trouble taking pictures of moon with phone camera - hard to align; can see well with eye.
 
 ## 2026-11
 - started "Plane Geometry 1938 - Stone and Mallory".
