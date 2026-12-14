@@ -10,135 +10,14 @@ on:
       logLevel:
         default: 'warning'
 
-# Serialize all runs that push to gh-pages. Concurrent force-pushes race and
-# fail with "cannot lock ref 'refs/heads/gh-pages'". A shared concurrency
-# group makes them queue instead of racing (indexing now runs inline in this job,
-# so this lock is the only gh-pages writer). cancel-in-progress: false means queued runs
-# wait, not cancel.
 concurrency:
   group: gh-pages
   cancel-in-progress: false
 
 jobs:
   transform:
-    # Workaround for https://github.com/actions/runner-images/issues/6680
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
     permissions:
       contents: write
-    steps:
-      - name: Inject slug/short variables
-        uses: rlespinasse/github-slug-action@v4.4.1
-      - name: Checkout
-        id: checkout
-        uses: actions/checkout@v7
-        with:
-          submodules: false
-          # Setting true above seems to lead to submodule updation problems.
-          fetch-depth: 1
-      - name: Update submodules
-        id: update_submods
-        run: |
-          set -o xtrace
-          git submodule update  --init --recursive
-          git submodule update --remote --merge --recursive
-      - name: Get changed files
-        id: changed-files
-        if: ${{ github.event_name != 'workflow_dispatch' }}
-        uses: tj-actions/changed-files@v47
-        with:
-          files_ignore: |
-            static/**
-            content/**
-      - name: Setup Hugo
-        id: setup_hugo
-        if: ${{ steps.changed-files.conclusion == 'skipped' || steps.changed-files.outputs.any_modified == 'true'}}
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: "0.170.1"
-          # extended: true
-        # Step 3 - Clean and don't fail
-      - name: Clean build_github directory
-        id: clean_build
-        if: steps.setup_hugo.conclusion == 'success'
-        run: |
-          rm -rf build_github
-          mkdir -p build_github
-          # Retain the previously deployed search index as a fallback: if the
-          # fresh pagefind run below fails, Deploy #1 still ships a working
-          # (if slightly stale) index instead of none at all. Hugo does not
-          # clean publishDir, so this survives the build below.
-          if [ ! -d build_github/pagefind ] && [ "${{ github.event_name }}" != "pull_request" ]; then
-            rm -rf /tmp/prev_pages
-            if git clone --depth 1 --filter=blob:none --sparse --no-checkout --no-single-branch "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" /tmp/prev_pages 2>/dev/null; then
-              cd /tmp/prev_pages
-              git sparse-checkout set pagefind 2>/dev/null || true
-              if git checkout gh-pages 2>/dev/null && [ -d pagefind ]; then
-                cp -r pagefind "$GITHUB_WORKSPACE/build_github/pagefind"
-                echo "restored previous index:"
-                du -sh "$GITHUB_WORKSPACE/build_github/pagefind"
-              else
-                echo "no previous pagefind index found; continuing without fallback"
-              fi
-              cd "$GITHUB_WORKSPACE"
-            else
-              echo "could not fetch previous deploy (first build?); continuing without fallback index"
-            fi
-          fi
-      - name: Build hugo site pages
-        id: hugo_build
-        if: steps.clean_build.conclusion == 'success'
-        run: |
-          hugo
-      - name: Deploy
-        id: deploy
-        if: ${{ github.event_name != 'pull_request' && steps.hugo_build.conclusion == 'success'}}
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./build_github
-          publish_branch: gh-pages
-          force_orphan: true # git history growth - even on non-src branches - makes cloning slow.
-      - name: Set up Node.js
-        id: setup_node
-        if: steps.deploy.conclusion == 'success'
-        uses: actions/setup-node@v7
-        with:
-          node-version: '24'
-      - name: Add swap space for pagefind
-        id: add_swap
-        if: steps.deploy.conclusion == 'success'
-        # Measured peak RSS ~17 GB on large corpora (e.g. vedAH_yajuH: 12.5k
-        # pages / ~2.6M words), but runners only have ~15 GB RAM. Without extra
-        # swap the kernel OOM-kills pagefind ("operation was canceled") or the
-        # box thrashes until "runner lost communication".
-        run: |
-          # Best-effort swap for pagefind's ~17 GB peak RSS on 15 GB runners.
-          # Must never fail the build: if the disk is too full for a swapfile,
-          # pagefind tries its luck in RAM (small sites fit without swap).
-          if sudo fallocate -l 16G /swapfile-pagefind 2>/dev/null || sudo fallocate -l 8G /swapfile-pagefind 2>/dev/null; then
-            sudo chmod 600 /swapfile-pagefind && sudo mkswap /swapfile-pagefind && sudo swapon /swapfile-pagefind || echo "WARNING: swap setup failed, continuing without extra swap"
-          else
-            echo "WARNING: no room for a swapfile, continuing without extra swap"
-            rm -f /swapfile-pagefind
-          fi
-          free -h
-          df -h /
-      - name: Build pagefind search index
-        id: build_index
-        if: steps.deploy.conclusion == 'success'
-        # Pinned pagefind; indexes the fresh build output in place (no separate
-        # multi-GB gh-pages checkout like the old index_pages.yml workflow).
-        run: |
-          rm -rf build_github/pagefind
-          npx --yes pagefind@1.6.0 --site build_github --output-path build_github/pagefind
-          du -sh build_github/pagefind
-      - name: Deploy site with index
-        id: deploy_index
-        if: steps.build_index.conclusion == 'success'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./build_github
-          publish_branch: gh-pages
-          force_orphan: true # git history growth - even on non-src branches - makes cloning slow.
+    uses: sanskrit-coders/sanskrit-documentation-theme-hugo/.github/workflows/reusable-hugo-site.yml@master
+    with:
+      check_changed_files: true
