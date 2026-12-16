@@ -45,8 +45,8 @@ Ranked roughly in decreasing order of intelligence
 - **Muse Spark 1.3** (est. ~816B total / ~42B active MoE, based on Muse Spark Open baseline) was good with general sanskrit; but markedly inferior to Gemini 4 models with intricate vedic text (didn't think of sandhi, touched lines it want' supposed to etc.). Also couldn't figure out how to use the IDE's diff interface unlike Gemini 4.
 - **Muse Ember 1.1 Free** (`opencode/muse-ember-1.1-free`, `opencode-go/muse-ember-1.1-free`, `openrouter/meta/muse-ember-1.1:free`; paid `meta/muse-ember-1.1`, $0.07/$0.35, cache read $0.002) (Meta, Dec 2026; parameters undisclosed by Meta — Aggregate est. ~750B total / ~44B active; smallest/most cost-efficient Muse model, efficient execution model for high-volume repeated/sub-agent work; multimodal text/image/video/audio/PDF in, text out; 1M context / 524K output; reasoning minimal–max, default max). Reported benchmarks: AA Intelligence Index v5.0.2 41 (max), Terminal-Bench 4.1 54.0%, AutomationBench-AA 71.6%, FrontierCode-AA 2.0 29.7%. Anecdotally better than Muse Spark 1.3. Made Sanskrit PR review mistakes (2026-12-13: flagged intended scripture-citation renumbering on vishvAsa/rAmAnujIyam#513 as an error; withdrawn and struck through after maintainer correction; maintainer then manually edited/removed 3 of the agent's inline comments on that PR).
 - **Crouton Alpha** (est. ~800B+ total / ~40B+ active MoE) much better than Beam. (supposed to be next muse)
-- **DeepSeek 4.1 Flash** (763B total: 552B core + 196B Engram memory; 8B prefill / 16B decode active) was good with sanskrit commentary interleaving. Reported benchmarks (various harnesses): DeepSWE v1.1 up to 72.6%, Terminal-Bench 2.1 up to 90.6%.
-- **Iceman Contributor Free** (stealth OpenCode & Opencode Go model; parameters undisclosed, no credible public estimate; 262K context). Contributor variant: `opencode-go/iceman-contributor-free`. Seems smarter than Nemotron 3 Ultra
+- **DeepSeek 4.1 Flash** (`opencode/deepseek-v4.1-flash-free`; 763B total: 552B core + 196B Engram memory; 8B prefill / 16B decode active) was good with sanskrit commentary interleaving. Reported benchmarks (various harnesses): DeepSWE v1.1 up to 72.6%, Terminal-Bench 2.1 up to 90.6%.
+- **Iceman Contributor Free** (stealth OpenCode & Opencode Go model; parameters undisclosed, no credible public estimate; 262K context). Contributor variant: `opencode-go/iceman-contributor-free`; base free variant: `opencode/iceman-free` (released 2026-11-06). Seems smarter than Nemotron 3 Ultra
 - **NVIDIA Nemotron 3 Ultra** (`nvidia/nemotron-3-ultra-550b-a55b:free`): 55B active / 550B total hybrid Transformer–Mamba MoE; frontier reasoning/orchestration; 1M context. Reported benchmarks: GPQA Diamond 87.0%, AIME 2025 94.3%, LiveCodeBench 89.0%, SWE-bench Verified 71.9%, Terminal-Bench 2.1 56.4%. Trial use only — no personal/confidential data. Free in Kilo.
 - **GLM 5.3** (744B–753B total / 40B active MoE; Flash: 320B total / 18B active MoE) - good with structured tasks and coding. Reported benchmarks (Z.ai): Terminal-Bench 2.1 88.2%, DeepSWE v1.1 66.9%, FrontierSWE 78.1%, SWE-Marathon v1.1 42.5%, HLE (w/ tools) 62.5%.
 - **Step 5 Preview Free** (604B total / 27B active MoE).
@@ -55,7 +55,7 @@ Ranked roughly in decreasing order of intelligence
 - **Particle AI Particle-1 Free** (`openrouter/particle-ai/particle-1:free`): rank-64 LoRA post-train of DeepSeek V4.1 Flash (~1.25% params trained), inheriting base backbone 552B core + 196B Engram memory / 8B prefill, 16B decode active; 1M context. Reported: ~28–52% fewer output tokens than base at roughly accuracy parity on coding benchmarks.
 - **InclusionAI Ling 3.2 Flash Free** (`openrouter/inclusionai/ling-3.2-flash:free`): Ling 3.2 Flash; 560B total / 25B active MoE; 1M context (native multimodal).
 - **ling 3.1 flash free** (560B total / 25B active MoE) - were quite bad at sanskrit.
-- **Beam Free 202611** (Reflection Beam 1.0: 501B total / 23.4B active MoE) was worse with sanskrit commentary interleaving; made overcomplications in programming. Stupider, but not too bad.
+- **Beam Free 202611** (Reflection Beam 1.0: 501B total / 23.4B active MoE; `opencode-go/beam-contributor`) was worse with sanskrit commentary interleaving; made overcomplications in programming. Stupider, but not too bad.
 - **GPT-6.1 Terra** (OpenAI, Oct 2026; `gpt-6.1-terra`; proprietary mid-tier MoE, undisclosed parameters; $1/$5; 1.05M context / 128K output). Reported benchmarks: Vals Index 60.47%, AA Intelligence Index v5.0 51, Terminal-Bench 4.0 49.49% (Vals) / 50.3% (OpenAI), Vibe Code Bench 84.0%.
 
 ### 200B+
@@ -69,15 +69,18 @@ Ranked roughly in decreasing order of intelligence
 - **Stealth Glyph Cluster** (`stealth/glyph-cluster`): reasoning model for coding and long-context analysis via Vercel AI Gateway; parameters undisclosed, no credible public estimate; 256K context; prompts may be retained for training.
 
 ### Rest
+- **SubQ Savant 1.4 Free** (`opencode/subq-savant-1.4-free`, `opencode-go/subq-savant-1.4-free`): OpenCode free model; parameters undisclosed, no credible public estimate; released 2026-12-04 (opencode-go variant 2026-12-06); status beta; variants low/high/max; $0/$0.
+- **Flint 1.1 Free** (`opencode/flint-v1.1-free`): OpenCode free model; parameters undisclosed, no credible public estimate; released 2026-12-02; status active; $0/$0.
+- **Big Pickle** (`opencode/big-pickle`): OpenCode free model; parameters undisclosed, no credible public estimate; released 2025-10-17; status active; $0/$0.
 - **GPT-6 Luna** (OpenAI, Sep 2026; `gpt-6-luna`; parameters undisclosed; ultra-low-cost high-volume GPT-6 tier, $0.10/$0.50; 1.05M context / 128K output). Reported benchmarks: Vals Index 52.32%, Terminal-Bench 4.0 13.64% (Vals), AA Intelligence Index v5.0 28.
 - **GPT-OSS 120B** (`gpt-oss-120b-medium`: 116.8B total / 5.1B active MoE).
-- **NVIDIA Nemotron 3.5 Super VL** (`nvidia/nemotron-3.5-super-vl:free`): 12B active / 120B total multimodal MoE; 1M context. Trial use only — no personal/confidential data. Free in Kilo.
+- **NVIDIA Nemotron 3.5 Super VL** (`opencode/nemotron-3.5-super-vl-free`, `nvidia/nemotron-3.5-super-vl:free`): 12B active / 120B total multimodal MoE; 1M context. Trial use only — no personal/confidential data. Free in Kilo.
 - **Junie Lite** (Qwen 3.6: 27B dense).
 - **Flint 40B Free** (`opencode/flint-40b-free`): 40B dense; recursive variant (`openrouter/recursive/flint-v1.0:free`) also available.
 - **Google Gemma 4 31B IT** (`google/gemma-4-31b-it:free`): 31B dense; instruction-tuned.
 - **NVIDIA Nemotron 3 Nano Omni** (`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`): 30B-A3B multimodal perception/context sub-agent; 256K context.
 - **Cohere North Mini Code** (`cohere/north-mini-code:free`): 3B active / 30B total sparse MoE; agentic coding; 256K context.
-- **NVIDIA Nemotron 3.5 Lightning** (`nvidia/nemotron-3.5-lightning:free`): 3B active / 30B total MoE; high-throughput agentic; 1M context. Reported benchmarks: MMLU-Pro 81.9%, GPQA 75.4%, IFBench 71.9%, AA-LCR 52.0%.
+- **NVIDIA Nemotron 3.5 Lightning** (`opencode/nemotron-3.5-lightning-free`, `nvidia/nemotron-3.5-lightning:free`): 3B active / 30B total MoE; high-throughput agentic; 1M context. Reported benchmarks: MMLU-Pro 81.9%, GPQA 75.4%, IFBench 71.9%, AA-LCR 52.0%.
 - **Tidepool Alpha Free** (`opencode/tidepool-alpha-free`): experimental alpha model; parameters undisclosed, no credible public estimate.
 - **LiquidAI LFM3-1.7B** (`liquid/lfm-3-1.7b:free`): 1.7B dense; 256K context; agents/tool calling/structured outputs.
 - **Auto Small free fallback** (no balance): `google/gemma-4-26b-a4b-it:free`.

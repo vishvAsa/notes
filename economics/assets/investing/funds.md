@@ -16,6 +16,8 @@ Over a long period of time, index funds seem to be equal to or better than most 
 
 Expense ratio eats into the annual return and affects performance - [IMG](https://i.imgur.com/vxtrHve.jpg). Factor both into account when picking a fund.
 
+The expense ratio (TER) is **not charged annually** — there is no yearly debit. It is accrued **daily** (annual % ÷ 365, on daily net assets) and deducted before NAV is declared, every day held, up or down. You never see it as a separate charge; published NAV/returns are already net of it. Regular plans embed distributor commission in the TER: e.g. Nippon India Nifty Smallcap 250 Index Fund Regular-Growth ~1.07% p.a. vs Direct-Growth ~0.48% (Nov 2026) — a ~0.6%/yr drag that compounds. (Noted 2026-12-15.)
+
 #### Fee types
 
 Various forms of fees are charged: these are separate from trading expenses. The simplest is the administration fees.
