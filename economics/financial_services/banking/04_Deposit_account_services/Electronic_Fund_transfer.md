@@ -33,10 +33,11 @@ This is commonly used for international money transfers.
 
 | Route | INR proceeds | Notes / constraints |
 |---|---|---|
-| **Xoom** | **₹1,18,44,706** | $50,000 max limit; requires US address proof (e.g. bank statement showing name, income, statement period) |
-| **Xe.com** | **₹1,18,37,742.30** | For $128,477 USD (`~₹92.14/USD`, ~0.32% below mid-market, $0 transfer fee) |
+| **Remitly** *(2026-12-22)* | **₹1,18,94,506.35** | First `$6,000` @ `₹93.21` promo + `$122,477` @ `₹92.55` (`₹92.58` blended vs `~₹92.46` live spot; `$0` Remitly fee, `$0` recipient fee; funded via **Wire transfer** so `$20` Ally / `$15` Schwab domestic wire applies; delivers ~45 min once wired; watch US sender-address KYC / tier limits on `$100K+`) |
+| **Xoom** *(2026-12-21)* | **₹1,18,44,706** | $50,000 max limit; requires US address proof (e.g. bank statement showing name, income, statement period) |
+| **Xe.com** *(2026-12-21)* | **₹1,18,37,742.30** | For $128,477 USD (`~₹92.14/USD`, ~0.32% below mid-market, $0 transfer fee) |
 | **Charles Schwab USD wire → IDFC FIRST (30p UCIC margin)** | **~₹1,18,32,874** *(est.)* | Offered **30 paise (`₹0.30/USD`)** below Interbank Rate (~0.325% spread, NIL exchange fee), minus $15 Schwab wire + `~₹2,941` FX GST — **requires pre-approved UCIC margin before sending** |
-| **ICICI Money2India** | **₹1,18,19,884.00** | `₹92.00/USD` |
+| **ICICI Money2India** *(2026-12-21)* | **₹1,18,19,884.00** | `₹92.00/USD` |
 | **Charles Schwab USD wire → IDFC FIRST (Card Rate fallback)** | **~₹1,16,64,000** *(est.)* | `₹90.82/USD` Card Rate (illustrative `₹90,79,555.24` net on `$100K` after `₹2,444.76` GST) — **~₹1.7L worse** if sent before UCIC margin is configured |
 
 ### IDFC FIRST Bank inward USD wire mechanics (confirmed Dec 2026)
@@ -45,7 +46,8 @@ This is commonly used for international money transfers.
 - **Fees & FX GST:** Exchange fee is **NIL** (₹300 waived), **but** Indian FX conversion GST (CGST Rule 32(2)(b): 18% of deemed value `₹5,500 + 0.1%` over ₹10L) still applies (`₹2,444.76` on `$100,000` at ₹90.82; `~₹2,941` on `$128,477` at ~₹92.14).
 - **SWIFT & charges:** SWIFT `IDFBINBBMUM`; correspondent bank details at [IDFC FIRST Inward Remittance](https://www.idfcfirst.bank.in/personal-banking/forex/inward-remittance/bank-details). Use charge code **`OUR`** if sender bears all wire/correspondent fees up front (otherwise correspondent banks may deduct `$15–$30` on `SHA`).
 - **Compliance, DI & FIRA:** Purpose code & supporting documents per [IDFC Retail Inward Remittance Checklist](https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/account-opening/Retail-Inward-Remittance-Document-Checklist-v1.pdf). Submit **Disposal Instruction (DI)** via IDFC Mobile App (`International Payments → Inward Remittance → Pending Transaction`) or branch email. **FIRA** is issued after credit completes.
-- **Takeaway vs Xe/Xoom:** At **30 paise/USD** (`~0.325%`), IDFC FIRST essentially matches Xe's ~0.32% spread gross, but nets **~₹4,800–₹6,000 less** than Xe (`₹1,18,37,742`) once you add Schwab's `$15` wire fee + `~₹2,941` FX GST — unless IDFC approves a tighter margin (e.g. **10–15 paise**) or Xe's source-of-funds/ACH caps get in the way. Xoom gives the best rate (`₹1,18,44,706`) but is capped at `$50K` per transfer and demands US income/address proof.
+- **Takeaway vs Remitly/Xe/Xoom:** Even at an aggressive **10–15 paise/USD** UCIC margin on Dec 22 (`~₹92.46 − ₹0.10 = ₹92.36`), IDFC FIRST nets `~₹1,18,62,000` after `$15` wire + `~₹2,947` FX GST — whereas **Remitly's** wire-funded quote (`₹92.55` standard / `₹93.21` promo on first `$6K` = `₹1,18,94,506` gross, `~₹1,18,92,654` after `$20` Ally domestic wire) beats even 10p IDFC by **`~₹30,000`** (subject to Remitly clearing Tier/KYC checks on a `$100K+` transfer).
+- **Remitly practical notes:** For large (`$100K+`) USD → INR transfers, Remitly requires **Wire transfer** funding (`$0` Remitly fee; domestic wire fee applies at sending US bank, e.g. `$20` Ally / `$15` Schwab) and may request US address proof / source-of-funds matching the sender profile address — ensure sender address matches your US bank statement / ID before wiring.
 
 ### Provider notes (migrated from `sevA-vikalpAH` `$$`)
 
