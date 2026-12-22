@@ -35,8 +35,8 @@ This is commonly used for international money transfers.
 |---|---|---|
 | **Xoom** *(2026-12-22, "first time rate")* | **₹1,18,97,523.00** | `₹92.604/USD` blended vs `~₹92.46` live spot; watch `$50,000` per-transfer cap (verify whether promo rate applies beyond `$50K` / first transfer) and US address/income proof (`Ally` statement) |
 | **Remitly** *(2026-12-22)* | **₹1,18,94,506.35** | First `$6,000` @ `₹93.21` promo + `$122,477` @ `₹92.55` (`₹92.58` blended vs `~₹92.46` live spot; `$0` Remitly/recipient fee; **Wire transfer** incurs `$20` Ally / `$15` Schwab domestic wire → `~₹1,18,92,654` net; delivers ~45 min once wired; watch US sender-address KYC / tier limits on `$100K+`) |
-| **Xoom** *(2026-12-21)* | **₹1,18,44,706** | Earlier quote (`~₹92.19/USD`), $50,000 max limit |
-| **Xe.com** *(2026-12-21)* | **₹1,18,37,742.30** | For $128,477 USD (`~₹92.14/USD`, ~0.32% below mid-market, $0 transfer fee) |
+| **Xe.com** *(2026-12-22)* | **₹1,18,80,036.93** | `₹92.468/USD` — at live spot, `$0` transfer fee, handles full `$128.5K` without `$50K` split |
+| **Xoom / Xe** *(2026-12-21)* | `₹1,18,44,706` / `₹1,18,37,742.30` | Earlier day quotes (`~₹92.14–₹92.19/USD`) |
 | **Charles Schwab USD wire → IDFC FIRST (30p UCIC margin)** | **~₹1,18,32,874** *(est. on 12-21 IBR; ~₹1,18,37,000 at 12-22 spot)* | Offered **30 paise (`₹0.30/USD`)** below Interbank Rate (~0.325% spread, NIL exchange fee), minus $15 Schwab wire + `~₹2,941` FX GST — **requires pre-approved UCIC margin before sending** |
 | **ICICI Money2India** *(2026-12-21)* | **₹1,18,19,884.00** | `₹92.00/USD` |
 | **Charles Schwab USD wire → IDFC FIRST (Card Rate fallback)** | **~₹1,16,64,000** *(est.)* | `₹90.82/USD` Card Rate (illustrative `₹90,79,555.24` net on `$100K` after `₹2,444.76` GST) — **~₹1.7–2.3L worse** if sent before UCIC margin is configured |
