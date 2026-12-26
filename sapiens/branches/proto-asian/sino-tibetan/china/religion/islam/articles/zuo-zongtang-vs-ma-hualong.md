@@ -1,0 +1,29 @@
++++
+title = "Zuo Zongtang vs Ma Hualong"
++++
+
+Source: [TW](https://x.com/Kongkongda5882/status/2135696609937871067) (空空道人 / @Kongkongda5882)
+
+Zuo Zongtang slaughtered Ma Hualong’s entire family—more than 300 people—the leader of the Ningxia rebels. The incident caused an uproar across the northwest at the time. Ma Hualong came from a prominent religious family and ruled Jinjipu like a local emperor, with grain and guns at his disposal and an official post he had bought.
+
+In 1880, the 68-year-old Zuo Zongtang led a large army out of Jiayuguan, carrying a black-lacquered coffin, and headed toward Yili, occupied by Tsarist Russia. When the troops reached Yumenguan, he reined in his horse and looked back toward Ningxia in the southeast. That was Jinjipu ten years earlier, the place that had brought him the most controversy in his life, and the source of his confidence that he could stand up to Tsarist Russia.
+
+Many people called Zuo Zongtang a “butcher” because, in the first lunar month of 1871, he ordered the execution of Ma Hualong’s entire family of 302 people, sparing not even young children. Memorials impeaching him for the “ill-omened killing of those who had surrendered” piled up high enough to reach his knees. Yet few people know that the night before he gave the order, this iron-willed commander of the Hunan Army sat in his tent all night, with three things before him: an intercepted secret letter, a list of Russian-made firearms recovered from a cellar, and Liu Songshan’s bloodstained final letter.
+
+Ma Hualong was never a rebel leader forced into rebellion. He was an opportunist who took “feigning surrender” to the extreme, and the central source of the turmoil in the northwest. Holding the Qing court’s title of “Provincial Military Commander, Designated for Appointment, with a Peacock Feather,” he served as the fifth leader of the Jahriyya Sufi order. Over four generations, his family had turned Jinjipu into an independent kingdom defended by three moats and 500 blockhouses.
+
+From 1863 onward, he surrendered to the Qing three times and rebelled again three times. In 1865, he tricked and killed a Qing vice-general. In 1870, he used another feigned surrender to blow up Liu Songshan, the general Zuo Zongtang relied on most. He even boasted that “killing one Han Chinese is better than making seven pilgrimages to Mecca.” When Lingzhou fell, more than 20,000 Han civilians died horribly at his hands.
+
+The Qing court at the time faced a life-or-death choice between coastal and frontier defense. Li Hongzhang pounded the table and said Xinjiang was a “barren wasteland” that might as well be handed over to Tsarist Russia and Yaqub Beg, while all the money should go to the navy. But Zuo Zongtang understood better than anyone that every day the northwest remained in turmoil, Xinjiang was one day closer to being lost. If Xinjiang fell, Mongolia and the imperial capital would be exposed to the great powers’ guns. Jinjipu was the nerve center of the northwestern rebellion. Unless Ma Hualong was rooted out, recovering Xinjiang would be nothing but empty talk.
+
+The Battle of Jinjipu was even more brutal than the suppression of the Taiping Rebellion. Zuo Zongtang committed 120,000 troops in all, besieging the stronghold for a full 16 months. Forty percent of the veteran Hunan Army’s company commanders were killed in action, and even transporting grain became a hellish challenge—shipping one shi of grain from Tongguan to the front in Ningxia cost 20 taels of silver, twenty times the price of grain inland.
+
+Many civilian grain porters collapsed along the way and never got up again. Ma Hualong took his dirty tricks to the extreme, too: he breached the Qin Canal to flood Qing army camps, sent cavalry to cut off the grain supply route, and even incited the local people to hate the Qing troops. Only when the food and fodder inside the stronghold were exhausted and people began eating one another did he have himself bound and taken out of the city to surrender, saying he would trade his entire family’s lives for a future for the Hui people.
+
+What truly made Zuo Zongtang abandon every option for leniency was what the Qing troops discovered after entering the city. In the hollow spaces within the city walls and in the cellars, they found more than 1,200 brand-new Russian-made rifles, 56 cannons, and secret letters between Ma Hualong and Yaqub Beg’s envoys, agreeing to coordinate an attack on the fifteenth day of the first lunar month to annihilate the Qing besieging force. His surrender had never been an admission of defeat. It was merely a ploy to buy time.
+
+In the end, Zuo Zongtang gave the order for the executions in the snow at Siqiliangzi in Wuzhong. Many people said he was too ruthless, but he sent the court just one reply: “If this family is not killed, the northwest will never know peace.” He knew all too well how resilient this order was. Since Su Sishisan’s uprising during the Qianlong reign, two Qing suppressions had failed to eradicate it. Leave even a single spark, and it would flare up again.
+
+But he never indiscriminately killed innocent people. He distributed relief grain and wasteland to ordinary Hui civilians, implemented separate settlements for Han and Hui residents, built irrigation works, and established free schools, using the gentlest possible means to heal the wounds in this land.
+
+After the Battle of Jinjipu, the northwestern rebels were instantly left without a leader and quickly fell apart. Three years later, Zuo Zongtang pacified Shaanxi and Gansu, then spent another two years recovering Xinjiang, bringing 1.6 million square kilometers of territory back into China’s hands. History never leaves people with a perfect choice. It only asks whether you dare bear a name cursed for all eternity to leave future generations a peaceful outcome. And Zuo Zongtang, through his entire life, gave the most resounding answer.
