@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Vishvas&#39;s notes  | Electronic Fund transfer</title>
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="generator" content="Hugo 0.170.1">
+    
+    
+      <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
+    
+
+    <link href="/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/" rel="alternate" type="application/rss+xml" title="Vishvas&#39;s notes" />
+    <link href="/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/" rel="feed" type="application/rss+xml" title="Vishvas&#39;s notes" />
+
+    <meta property="og:url" content="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/">
+	<meta property="og:site_name" content="Vishvas&#39;s notes">
+	<meta property="og:title" content="Electronic Fund transfer">
+	<meta property="og:description" content="ACH With ACH (Automatic clearing house), money transfer between banks is done electronically within a given country. They are commonly used to process direct deposits etc.. To use ACH, one needs to know the routing numbers/ ABA codes and the account numbers for the source and destination accounts.
+Reversal/ availability The payer’s bank also has the right to reverse the transfer within a few days (5 in USA) - so funds may not be immediately available for withdrawal.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="economics">
+
+	<meta itemprop="name" content="Electronic Fund transfer">
+	<meta itemprop="description" content="ACH With ACH (Automatic clearing house), money transfer between banks is done electronically within a given country. They are commonly used to process direct deposits etc.. To use ACH, one needs to know the routing numbers/ ABA codes and the account numbers for the source and destination accounts.
+Reversal/ availability The payer’s bank also has the right to reverse the transfer within a few days (5 in USA) - so funds may not be immediately available for withdrawal.">
+	<meta itemprop="wordCount" content="1357">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Electronic Fund transfer">
+	<meta name="twitter:description" content="ACH With ACH (Automatic clearing house), money transfer between banks is done electronically within a given country. They are commonly used to process direct deposits etc.. To use ACH, one needs to know the routing numbers/ ABA codes and the account numbers for the source and destination accounts.
+Reversal/ availability The payer’s bank also has the right to reverse the transfer within a few days (5 in USA) - so funds may not be immediately available for withdrawal.">
+<script type="text/javascript">
+    
+    let baseURL = "https:\/\/vishvAsa.github.io\/notes\/";
+    let basePath = "/" + baseURL.split("/").slice(3).join("/");
+    let siteParams = JSON.parse("{\u0022build_img\u0022:\u0022https:\/\/github.com\/vishvAsa\/notes\/actions\/workflows\/build.yml\/badge.svg\u0022,\u0022build_url\u0022:\u0022https:\/\/github.com\/vishvAsa\/notes\/actions\/workflows\/build.yml\u0022,\u0022contactlink\u0022:\u0022https:\/\/github.com\/vishvAsa\/notes\/issues\/new\u0022,\u0022env\u0022:\u0022production\u0022,\u0022githubeditmepathbase\u0022:\u0022https:\/\/github.com\/vishvAsa\/notes\/edit\/content\/\u0022,\u0022js_extras\u0022:[\u0022mathjax\u0022]}");
+    let pageDefaultsList = JSON.parse("[{\u0022scope\u0022:{\u0022pathPrefix\u0022:\u0022\u0022},\u0022values\u0022:{\u0022comments\u0022:true,\u0022layout\u0022:\u0022page\u0022,\u0022search\u0022:true,\u0022sidebar\u0022:\u0022home_sidebar\u0022}}]");
+    let sidebarsData = JSON.parse("{\u0022home_sidebar\u0022:{\u0022contents\u0022:[{\u0022url\u0022:\u0022recdir:\/\/\u0022},{\u0022contents\u0022:[{\u0022title\u0022:\u0022ज्यौतिषम्\u0022,\u0022url\u0022:\u0022..\/jyotiSham\/\u0022},{\u0022title\u0022:\u0022संस्कृतम्\u0022,\u0022url\u0022:\u0022..\/sanskrit\/\u0022},{\u0022title\u0022:\u0022देवः\u0022,\u0022url\u0022:\u0022..\/devaH\/\u0022},{\u0022title\u0022:\u0022आगमः\u0022,\u0022url\u0022:\u0022..\/AgamaH\/\u0022},{\u0022title\u0022:\u0022आगमः शैवः\u0022,\u0022url\u0022:\u0022..\/AgamaH_shaivaH\/\u0022},{\u0022title\u0022:\u0022आगमः वैष्णवः\u0022,\u0022url\u0022:\u0022..\/AgamaH_vaiShNavaH\/\u0022},{\u0022title\u0022:\u0022रामानुजीयम्\u0022,\u0022url\u0022:\u0022..\/rAmAnujIyam\/\u0022},{\u0022title\u0022:\u0022माध्वम्\u0022,\u0022url\u0022:\u0022..\/mAdhvam\/\u0022},{\u0022title\u0022:\u0022आगमः ब्राह्मः\u0022,\u0022url\u0022:\u0022..\/AgamaH_brAhmaH\/\u0022},{\u0022title\u0022:\u0022कल्पान्तरम्\u0022,\u0022url\u0022:\u0022..\/kalpAntaram\/\u0022},{\u0022title\u0022:\u0022Notes Home\u0022,\u0022url\u0022:\u0022..\/notes\/\u0022},{\u0022title\u0022:\u0022वेदाः\u0022,\u0022url\u0022:\u0022..\/vedAH\/\u0022},{\u0022title\u0022:\u0022वेदाः - ऋक्\u0022,\u0022url\u0022:\u0022..\/vedAH_Rk\/\u0022},{\u0022title\u0022:\u0022वेदाः - यजुः\u0022,\u0022url\u0022:\u0022..\/vedAH_yajuH\/\u0022},{\u0022title\u0022:\u0022वेदाः - साम\u0022,\u0022url\u0022:\u0022..\/vedAH_sAma\/\u0022},{\u0022title\u0022:\u0022पुराणम्\u0022,\u0022url\u0022:\u0022..\/purANam\u0022},{\u0022title\u0022:\u0022पुराणम् वैष्णवम्\u0022,\u0022url\u0022:\u0022..\/purANam_vaiShNavam\/\u0022},{\u0022title\u0022:\u0022महाभारतम्\u0022,\u0022url\u0022:\u0022..\/mahAbhAratam\/\u0022},{\u0022title\u0022:\u0022रामायणम्\u0022,\u0022url\u0022:\u0022..\/rAmAyaNam\/\u0022},{\u0022title\u0022:\u0022काव्यम्\u0022,\u0022url\u0022:\u0022..\/kAvyam\/\u0022},{\u0022title\u0022:\u0022मीमांसा\u0022,\u0022url\u0022:\u0022..\/mImAMsA\/\u0022},{\u0022title\u0022:\u0022ಕನ್ನಡ\u0022,\u0022url\u0022:\u0022..\/kannaDa\/\u0022},{\u0022title\u0022:\u0022त्रिपिटकम्\u0022,\u0022url\u0022:\u0022..\/tipiTaka\/\u0022},{\u0022title\u0022:\u0022पाळयः\u0022,\u0022url\u0022:\u0022..\/pALi\/\u0022},{\u0022title\u0022:\u0022भाषान्तरम्\u0022,\u0022url\u0022:\u0022..\/bhAShAntaram\/\u0022},{\u0022title\u0022:\u0022English Lit\u0022,\u0022url\u0022:\u0022..\/english\/\u0022},{\u0022title\u0022:\u0022Book pub\u0022,\u0022url\u0022:\u0022..\/book-pub\u0022},{\u0022title\u0022:\u0022शिलालेखाः आर्यावर्तादि\u0022,\u0022url\u0022:\u0022..\/epigraphy_AryAvartAdi\/\u0022},{\u0022title\u0022:\u0022शिलालेखाः कर्णाट\u0022,\u0022url\u0022:\u0022..\/epigraphy_karNATa\/\u0022},{\u0022title\u0022:\u0022शिलालेखाः द्रमिडादि\u0022,\u0022url\u0022:\u0022..\/epigraphy_dramiDAdi\/\u0022},{\u0022title\u0022:\u0022द्युगङ्गा\u0022,\u0022url\u0022:\u0022..\/dyugangaa\/\u0022},{\u0022title\u0022:\u0022Vishvas\u0027s home page\u0022,\u0022url\u0022:\u0022..\/\u0022}],\u0022title\u0022:\u0022सङ्ग्रहान्तरम्\u0022},{\u0022title\u0022:\u0022\\u003ci class=\\\u0022fas fa-hand-holding-heart\\\u0022\\u003e\\u003c\/i\\u003eDonate Via Vishvas\u0022,\u0022url\u0022:\u0022https:\/\/vishvAsa.github.io\/interests\/dharma-via-vishvas\/\u0022}],\u0022title\u0022:\u0022Parts\u0022}}");
+    let siteBuildTs = "1798283880";
+    
+    var pageRelUrlTree = {};
+    
+    var __sdIndexPromise = (function () {
+        if (typeof location !== "undefined" && location.protocol === "file:") return null;
+        var normBase = baseURL.endsWith("/") ? baseURL : (baseURL + "/");
+        var idxUrl = normBase + "index.json?v=" + siteBuildTs;
+        if (typeof caches !== "undefined" && typeof fetch !== "undefined") {
+            return caches.open("sd-theme-index-v1").then(function (cache) {
+                return cache.match(idxUrl).then(function (cached) {
+                    if (cached) return cached.json();
+                    return fetch(idxUrl).then(function (resp) {
+                        if (!resp.ok) throw new Error("Network response was not ok");
+                        var clone = resp.clone();
+                        cache.keys().then(function (keys) {
+                            var prefix = normBase + "index.json";
+                            keys.forEach(function (k) {
+                                if (k.url.indexOf(prefix) === 0 && k.url !== idxUrl) cache.delete(k);
+                            });
+                        }).catch(function () {});
+                        cache.put(idxUrl, clone).catch(function () {});
+                        return resp.json();
+                    });
+                });
+            }).catch(function () {
+                return fetch(idxUrl).then(function (r) {
+                    if (!r.ok) throw new Error("Network response was not ok");
+                    return r.json();
+                });
+            });
+        }
+        if (typeof fetch !== "undefined") {
+            return fetch(idxUrl).then(function (r) {
+                if (!r.ok) throw new Error("Network response was not ok");
+                return r.json();
+            });
+        }
+        return null;
+    })();
+</script>
+    
+    <script type="text/javascript">
+  let pageVars = {};
+  pageVars.pageUrlMinusBasePath = ("\/notes\/economics\/financial_services\/banking\/04_Deposit_account_services\/Electronic_Fund_transfer\/".replace(basePath, "/")).replace(/\/+/g, "/");
+  pageVars.pageParams = JSON.parse("{\u0022draft\u0022:false,\u0022iscjklanguage\u0022:false,\u0022logicalName\u0022:\u0022Electronic_Fund_transfer.md\u0022,\u0022title\u0022:\u0022Electronic Fund transfer\u0022}");
+  pageVars.pageSource = "economics\/financial_services\/banking\/04_Deposit_account_services\/Electronic_Fund_transfer.md";
+  console.log(pageVars.pageSource);
+  var pageDefaults = {};
+  for (let possiblePageDefaults of pageDefaultsList) {
+    if (pageVars.pageSource.startsWith(possiblePageDefaults.scope.pathPrefix)) {
+      pageDefaults = possiblePageDefaults.values;
+    }
+  }
+    
+</script>
+
+    
+    
+    
+    
+    <script defer src="/notes/webpack_dist/uiLib-bundle.js"></script>
+
+
+<script>
+    MathJax = {
+        tex: {
+            inlineMath: [ ["@#", "#@"], ["\\(", "\\)"] ],
+            displayMath: [ ["$$","$$"], ["\\[", "\\]"] ],
+            processEscapes: true,  
+        },
+        svg: {
+            fontCache: 'global'
+        },
+        options: {
+            ignoreHtmlClass: "tex2jax_ignore|dno"
+        }
+    };
+</script>
+<script type="text/javascript" id="MathJax-script" async
+        src="/notes/non_webpack_js/mathjax/tex-svg.js">
+</script>
+
+
+
+
+
+
+    <link rel="stylesheet" href="/notes/webpack_dist/uiLib.css">
+<link rel="stylesheet" href="/notes/css/uiLibPrint.css" media="print" >
+<link rel="stylesheet" href="/notes/css/fonts.css" >
+<link rel="stylesheet" href="/notes/css/@fortawesome/fontawesome-free/css/solid.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/notes/css/@fortawesome/fontawesome-free/css/fontawesome.min.css" media="print" onload="this.media='all'">
+<noscript>
+  <link rel="stylesheet" href="/notes/css/@fortawesome/fontawesome-free/css/solid.min.css">
+  <link rel="stylesheet" href="/notes/css/@fortawesome/fontawesome-free/css/fontawesome.min.css">
+</noscript>
+
+<link rel="alternate" hreflang="sa-Deva" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/" />
+<link rel="alternate" hreflang="sa-Deva" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=devanagari" />
+
+<link rel="alternate" hreflang="sa-Knda" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=kannada" />
+<link rel="alternate" hreflang="sa-Mlym" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=malayalam" />
+<link rel="alternate" hreflang="sa-Telu" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=telugu" />
+<link rel="alternate" hreflang="sa-Taml-t-sa-Taml-m0-superscript" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=tamil_superscripted" />
+<link rel="alternate" hreflang="sa-Taml" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=tamil" />
+<link rel="alternate" hreflang="sa-Gran" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=grantha" />
+
+<link rel="alternate" hreflang="sa-Gujr" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=gujarati" />
+<link rel="alternate" hreflang="sa-Guru" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=gurmukhi" />
+<link rel="alternate" hreflang="sa-Shar" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=sharada" />
+<link rel="alternate" hreflang="sa-Dogr" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=dogra" />
+<link rel="alternate" hreflang="sa-Phag" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=phags_pa" />
+<link rel="alternate" hreflang="sa-Tibt" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=tibetan" />
+<link rel="alternate" hreflang="sa-Sidd" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=siddham" />
+<link rel="alternate" hreflang="sa-Newa" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=newa" />
+<link rel="alternate" hreflang="sa-Modi" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=modi" />
+<link rel="alternate" hreflang="sa-Tirh" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=tirhuta_maithili" />
+<link rel="alternate" hreflang="sa-Gong" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=gondi_gujala" />
+<link rel="alternate" hreflang="sa-Gonm" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=gondi_masaram" />
+
+
+<link rel="alternate" hreflang="sa-Orya" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=oriya" />
+<link rel="alternate" hreflang="sa-Beng-t-sa-Beng-m0-assamese" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=assamese" />
+<link rel="alternate" hreflang="sa-Beng" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=bengali" />
+<link rel="alternate" hreflang="sa-Mtei" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=manipuri" />
+<link rel="alternate" hreflang="sa-Sinh" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=sinhala" />
+<link rel="alternate" hreflang="sa-Limb" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=limbu" />
+<link rel="alternate" hreflang="sa-Lepc" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=lepcha" />
+
+
+<link rel="alternate" hreflang="sa-Cyrl" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=cyrillic" />
+<link rel="alternate" hreflang="sa-Latn-t-sa-Zyyy-m0-iso" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=iso" />
+<link rel="alternate" hreflang="sa-Latn-t-sa-Zyyy-m0-iast" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=iast" />
+<link rel="alternate" hreflang="sa-Aran" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=urdu" />
+<link rel="alternate" hreflang="sa-Avst" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=avestan" />
+
+<link rel="alternate" hreflang="sa-Brah" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=brahmi" />
+<link rel="alternate" hreflang="sa-Khar" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=kharoshthi" />
+<link rel="alternate" hreflang="sa-Zanb" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=zanbazar_square" />
+<link rel="alternate" hreflang="sa-Bhks" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=bhaiksuki" />
+
+<link rel="alternate" hreflang="sa-Bali" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=balinese" />
+<link rel="alternate" hreflang="sa-Java" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=javanese" />
+<link rel="alternate" hreflang="sa-Laoo" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=lao" />
+<link rel="alternate" hreflang="sa-Laoo-t-sa-Laoo-m0-Laopali" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=lao_pali" />
+<link rel="alternate" hreflang="sa-Mymr" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=burmese" />
+<link rel="alternate" hreflang="sa-Mymr-t-sa-Mymr-m0-Mon" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=mon" />
+<link rel="alternate" hreflang="sa-Cham" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=cham" />
+<link rel="alternate" hreflang="sa-Khmr" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=khmer" />
+<link rel="alternate" hreflang="sa-Thai" href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/?transliteration_target=thai" />
+
+  </head>
+
+  <body class="ma0 bg-near-white">
+    
+\(
+% groupings of objects.
+\newcommand{\set}[1]{\left\{ #1 \right\}}
+\newcommand{\seq}[1]{\left(#1\right)}
+\newcommand{\ang}[1]{\langle#1\rangle}
+\newcommand{\tuple}[1]{\left(#1\right)}
+\newcommand{\size}[1]{\left| #1\right|}
+
+\newcommand{\comp}{\circ}
+
+
+% numerical shortcuts.
+\newcommand{\abs}[1]{\left| #1\right|}
+\newcommand{\floor}[1]{\left\lfloor #1 \right\rfloor}
+\newcommand{\ceil}[1]{\left\lceil #1 \right\rceil}
+
+% linear algebra shortcuts.
+\newcommand{\change}{\Delta}
+\newcommand{\norm}[1]{\left\| #1\right\|}
+\newcommand{\dprod}[1]{\langle#1\rangle}
+\newcommand{\linspan}[1]{\langle#1\rangle}
+\newcommand{\conj}[1]{\overline{#1}}
+\newcommand{\der}[1]{\frac{d#1}{dx}}
+\newcommand{\lap}{\Delta}
+\newcommand{\kron}{\otimes}
+\newcommand{\nperp}{\nvdash}
+
+\newcommand{\mat}[1]{\left[ \begin{smallmatrix}#1 \end{smallmatrix} \right]}
+
+% derivatives and limits
+\newcommand{\partder}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\partdern}[3]{\frac{\partial^{#3 #1}}{\partial #2^{#3}}}
+\newcommand{\gradient}{\nabla}
+\newcommand{\subdifferential}{\partial}
+
+% Arrows
+\newcommand{\diverge}{\nearrow}
+\newcommand{\notto}{\nrightarrow}
+\newcommand{\up}{\uparrow}
+\newcommand{\down}{\downarrow}
+% gets and gives are defined!
+
+% ordering operators
+\newcommand{\oleq}{\preceq}
+\newcommand{\ogeq}{\succeq}
+
+% programming and logic operators
+\newcommand{\dfn}{:=}
+\newcommand{\assign}{:=}
+\newcommand{\co}{\ co\ }
+\newcommand{\en}{\ en\ }
+
+
+% logic operators
+\newcommand{\xor}{\oplus}
+\newcommand{\Land}{\bigwedge}
+\newcommand{\Lor}{\bigvee}
+\newcommand{\finish}{\Box}
+\newcommand{\contra}{\Rightarrow \Leftarrow}
+\newcommand{\iseq}{\stackrel{_?{=}}}
+
+
+% Set theory
+\newcommand{\symdiff}{\Delta}
+\newcommand{\setdiff}{\backslash}
+\newcommand{\union}{\cup}
+\newcommand{\inters}{\cap}
+\newcommand{\Union}{\bigcup}
+\newcommand{\Inters}{\bigcap}
+\newcommand{\nullSet}{\phi}
+
+
+% graph theory
+\newcommand{\nbd}{\Gamma}
+
+% Script alphabets
+% For reals, use \Re
+
+% greek letters
+\newcommand{\eps}{\epsilon}
+\newcommand{\del}{\delta}
+\newcommand{\ga}{\alpha}
+\newcommand{\gb}{\beta}
+\newcommand{\gd}{\del}
+\newcommand{\gp}{\pi}
+\newcommand{\gf}{\phi}
+\newcommand{\gh}{\eta}
+\newcommand{\gF}{\Phi}
+\newcommand{\gl}{\lambda}
+\newcommand{\gm}{\mu}
+\newcommand{\gn}{\nu}
+\newcommand{\gr}{\rho}
+\newcommand{\gs}{\sigma}
+\newcommand{\gth}{\theta}
+\newcommand{\gx}{\xi}
+\newcommand{\gw}{\omega}
+
+\newcommand{\sw}{\sigma}
+\newcommand{\SW}{\Sigma}
+\newcommand{\ew}{\lambda}
+\newcommand{\EW}{\Lambda}
+
+\newcommand{\Del}{\Delta}
+\newcommand{\gD}{\Delta}
+\newcommand{\gG}{\Gamma}
+\newcommand{\gW}{\Omega}
+\newcommand{\gS}{\Sigma}
+\newcommand{\gTh}{\Theta}
+
+% Bold english letters.
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bB}{\mathbf{B}}
+\newcommand{\bC}{\mathbf{C}}
+\newcommand{\bD}{\mathbf{D}}
+\newcommand{\bE}{\mathbf{E}}
+\newcommand{\bF}{\mathbf{F}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\bH}{\mathbf{H}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bJ}{\mathbf{J}}
+\newcommand{\bK}{\mathbf{K}}
+\newcommand{\bL}{\mathbf{L}}
+\newcommand{\bM}{\mathbf{M}}
+\newcommand{\bN}{\mathbf{N}}
+\newcommand{\bO}{\mathbf{O}}
+\newcommand{\bP}{\mathbf{P}}
+\newcommand{\bQ}{\mathbf{Q}}
+\newcommand{\bR}{\mathbf{R}}
+\newcommand{\bS}{\mathbf{S}}
+\newcommand{\bT}{\mathbf{T}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bV}{\mathbf{V}}
+\newcommand{\bW}{\mathbf{W}}
+\newcommand{\bX}{\mathbf{X}}
+\newcommand{\bY}{\mathbf{Y}}
+\newcommand{\bZ}{\mathbf{Z}}
+
+\newcommand{\bba}{\mathbf{a}}
+\newcommand{\bbb}{\mathbf{b}}
+\newcommand{\bbc}{\mathbf{c}}
+\newcommand{\bbd}{\mathbf{d}}
+\newcommand{\bbe}{\mathbf{e}}
+\newcommand{\bbf}{\mathbf{f}}
+\newcommand{\bbg}{\mathbf{g}}
+\newcommand{\bbh}{\mathbf{h}}
+\newcommand{\bbk}{\mathbf{k}}
+\newcommand{\bbl}{\mathbf{l}}
+\newcommand{\bbm}{\mathbf{m}}
+\newcommand{\bbn}{\mathbf{n}}
+\newcommand{\bbp}{\mathbf{p}}
+\newcommand{\bbq}{\mathbf{q}}
+\newcommand{\bbr}{\mathbf{r}}
+\newcommand{\bbs}{\mathbf{s}}
+\newcommand{\bbt}{\mathbf{t}}
+\newcommand{\bbu}{\mathbf{u}}
+\newcommand{\bbv}{\mathbf{v}}
+\newcommand{\bbw}{\mathbf{w}}
+\newcommand{\bbx}{\mathbf{x}}
+\newcommand{\bby}{\mathbf{y}}
+\newcommand{\bbz}{\mathbf{z}}
+\newcommand{\0}{\mathbf{0}}
+\newcommand{\1}{\mathbf{1}}
+
+% Caligraphic english alphabet
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+
+
+% Formatting shortcuts
+\newcommand{\red}[1]{\textcolor{red}{#1}}
+\newcommand{\blue}[1]{\textcolor{blue}{#1}}
+\newcommand{\htext}[2]{\texorpdfstring{#1}{#2}}
+
+% Statistics
+\newcommand{\distr}{\sim}
+\newcommand{\stddev}{\sigma}
+\newcommand{\covmatrix}{\Sigma}
+\newcommand{\mean}{\mu}
+\newcommand{\param}{\theta}
+\newcommand{\gthEst}{\hat{\theta}}
+\newcommand{\ftr}{\phi}
+\newcommand{\est}[1]{\hat{#1}}
+
+% General utility
+\newcommand{\todo}[1]{\textbf{[TODO]}] \footnote{TODO: #1}}
+\newcommand{\tbc}{[\textbf{Incomplete}]}
+\newcommand{\chk}{[\textbf{Check}]}
+\newcommand{\why}{[\textbf{Find proof}]}
+\newcommand{\opt}[1]{\textit{#1}}
+
+\newcommand{\experience}[1]{[\textbf{Personal Experience}]: #1 \blacktriangle}
+\newcommand{\pf}[1]{[\textbf{Proof}]: #1 \Box}
+\newcommand{\core}[1]{\textbf{Core Idea}: #1 \Arrowvert}
+\newcommand{\example}[1]{\textbf{Example}: #1 \blacktriangle}
+\newcommand{\error}[1]{\textbf{Error alert}: #1 \triangle}
+\newcommand{\oprob}{[\textbf{OP}]: }
+
+
+\renewcommand{\~}{\htext{$\sim$}{~}}
+
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+
+
+\)
+
+
+
+    
+<header class="p-1 bg-yellow noPrint">
+    <nav role="navigation" class="col">
+      <div id="div_top_bar" class="row">
+        <div class="col-md-3 justify-content-start">
+          <a  href="/" class="btn col border">
+            <i class="fas fa-gopuram ">Vishvas&#39;s notes <br/> Electronic Fund transfer</i>
+          </a>
+        </div>
+        <div id="div_top_bar_right" class="col-md-auto d-flex justify-content-center">
+          <button class="btn btn-light"  href="#transliterationDropdown" data-toggle="collapse">
+            ✍
+          </button>
+          <select id="transliterationDropdown" size="1" class="collapse" onchange="module_uiLib.default.content.updateTransliteration()">
+            <optgroup label="🌍">
+              <option value="iso">āISO</option>
+              <option value="iso_vedic">āi-āu</option>
+              <option value="cyrillic">пу</option>
+              <option value="urdu">نس</option>
+              <option value="??">🌍??</option>
+            </optgroup>
+            <optgroup label="🛕🧭S">
+              <option value="kannada">ಅ</option>
+              <option value="malayalam">അ</option>
+              <option value="telugu">క</option>
+              <option value="tamil_superscripted">க²</option>
+              <option value="tamil_extended">க</option>
+              <option value="grantha">𑌅</option>
+            </optgroup>
+            <optgroup label="🛕🧭N">
+              <option value="devanagari" selected="">स</option>
+              <option value="gujarati">અ</option>
+              <option value="gurmukhi">ਅ</option>
+            </optgroup>
+            <optgroup label="🛕🧭E">
+              <option value="oriya">ଅ</option>
+              <option value="assamese">অস</option>
+              <option value="bengali">অ</option>
+            </optgroup>
+            <optgroup label="🛕🏺📜">
+              <option value="sharada">𑆑𑇀𑆰</option>
+              <option value="brahmi">𑀅</option>
+            </optgroup>
+            <optgroup label="🛕🌋">
+              <option value="balinese">ᬩᬮᬶ</option>
+            </optgroup>
+          </select>
+          <div>
+          <button class="btn btn-outline-secondary btn-sm"  href="#transliterationDropdownAlt" data-toggle="collapse">
+          (✍)
+          </button>
+          <select id="transliterationDropdownAlt" size="1"  style="font-size:12px" class="bg-light-yellow collapse" onchange="module_uiLib.default.content.updateTransliteration()">
+            <optgroup label="🌍">
+              <option value="iso">āISO</option>
+              <option value="iso_vedic">āi-āu</option>
+              <option value="cyrillic">пу</option>
+              <option value="urdu">نس</option>
+              <option value="??">🌍??</option>
+            </optgroup>
+            <optgroup label="🛕🧭S">
+              <option value="kannada">ಅ</option>
+              <option value="malayalam">അ</option>
+              <option value="telugu">క</option>
+              <option value="tamil_superscripted">க²</option>
+              <option value="tamil_extended">க</option>
+              <option value="grantha">𑌅</option>
+            </optgroup>
+            <optgroup label="🛕🧭N">
+              <option value="devanagari" selected="">स</option>
+              <option value="gujarati">અ</option>
+              <option value="gurmukhi">ਅ</option>
+            </optgroup>
+            <optgroup label="🛕🧭E">
+              <option value="oriya">ଅ</option>
+              <option value="assamese">অস</option>
+              <option value="bengali">অ</option>
+            </optgroup>
+            <optgroup label="🛕🏺📜">
+              <option value="sharada">𑆑𑇀𑆰</option>
+              <option value="brahmi">𑀅</option>
+            </optgroup>
+            <optgroup label="🛕🌋">
+              <option value="balinese">ᬩᬮᬶ</option>
+            </optgroup>
+          </select>
+          </div>
+          <div class="row col d-flex  dropdown">
+            <button class="btn btn-secondary-outline btn-sm dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              A±
+            </button>
+            <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+            <a class="btn btn-secondary btn-sm" onclick="module_uiLib.changeTextSize(2)">A+</a>
+            <a class="btn btn-secondary btn-sm" onclick="module_uiLib.changeTextSize(-2)">A-</a>
+            </div>
+          </div>
+          <button class="btn btn-light btn-sm"  href="#commentStyleDropdown" data-toggle="collapse">
+            🗨
+          </button>
+          <select id="commentStyleDropdown" class="collapse" size="1" onchange="module_uiLib.default.content.updateCommentStyleFromDropdown()">
+            <option value="on">✔</option>
+            <option value="hidden">✗</option>
+          </select>
+          <div><a id="expandAllButton" class="btn btn-secondary" onclick="module_uiLib.default.query.setParamsAndGo({'expandDetails': '.*'})">↕️️</a></div>
+          <div id="printStyleDiv" class="row col d-flex  dropdown">
+          <button class="btn btn-light btn-sm dropdown-toggle"  href="#printStyleDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+          🖨
+          </button>
+            <div class="dropdown-menu col" aria-labelledby="printStyleDropdown">
+              <div class="row justify-content-center">
+                <p>Cols:</p>
+                <input type="number" min="1" max="10" value="2" step="1" id="tbColumns" style="width: 3ch;"  accesskey="c"/>
+              </div>
+              <div class="row justify-content-center">
+                <p>A±:</p> <input type="text" id="tbBodyFontSize" value="0.4cm" style="width: 6ch;"  accesskey="f"></input>
+              </div>
+              <div class="row justify-content-center">
+                <p>Incl:</p> <input checked type="checkbox" id="tbIncludeStyle" value="on"></input>
+                <button id="btnPrintStyle" onclick="module_uiLib.default.content.updatePrintStyle()">🖨
+                </button>
+              </div>
+            </div>
+        </div>
+        </div>
+        <div id="audioDiv" class="row col d-flex  dropdown">
+          <button class="btn btn-secondary-outline btn-sm dropdown-toggle" type="button" id="audioDropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            🎧
+          </button>
+          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+          <a id="speakerButton" class="btn btn-outline-secondary btn-sm" onclick="module_uiLib.default.content.handleSpeakToggle()">⏯</a>
+          <button id="speakerPauseButton" class="btn btn-outline-secondary btn-sm" onclick="module_uiLib.default.content.handlePauseToggle()">⏸</button>
+          <select id="ttsEngineSelect" class="form-control form-control-sm d-inline-block w-auto ml-1" title="TTS Engine">
+            <option value="suvaak">Suvaak (Vedic svaras)</option>
+            <option value="ninada-mobile">Ninada Mobile (22 MB)</option>
+            <option value="ninada-studio">Ninada Studio (28 MB)</option>
+            <option value="WebSynth">Browser</option>
+          </select>
+          <span id="ttsStatus" class="small text-muted ml-2"></span>
+            <div id="audioOptionsDiv" class="row justify-content-center" >
+              <div>
+                <p class="lead">Vol</p>
+                <input type="range" min="0" max="1" value="1" step="0.1" id="volume" />
+                <span id="volume-label" class="ms-2">1</span>
+              </div>
+              <div class="mx-5">
+                <p class="lead">Rate</p>
+                <input type="range" min="0.1" max="10" value="1" id="rate" step="0.1" />
+                <span id="rate-label" class="ms-2">1</span>
+              </div>
+              <div>
+                <p class="lead">Pitch</p>
+                <input type="range" min="0" max="2" value="1" step="0.1" id="pitch" />
+                <span id="pitch-label" class="ms-2">1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="https://vishvAsa.github.io/notes/search"  class="btn btn-light btn-sm">🥽🔦</a>
+        <div class="row col  d-flex justify-content-center">
+          <div><a id="previousPage" href="" class="btn btn-secondary">###<i class="fas fa-caret-left"></i></a></div>
+          <div ><a id="nextPage" href="" class="btn btn-secondary"><i class="fas fa-caret-right"></i> ### </a></div>
+        </div>
+        <ul id="top-bar-right-custom" class="list-group list-group-horizontal">
+        </ul>
+      </div>
+    </nav>
+</header>
+
+    
+    <div class="row" name="contentRow">
+      
+      <aside class="col-md-3 card border noPrint " id="sidebar">
+          <div id="fastSearch">
+              <datalist id="pageDataList"></datalist>
+              <input id="searchInput" placeholder="शीर्षिकान्विष्यताम्" list="pageDataList" onchange="module_uiLib.default.navigation.pageLoader()">
+          </div>
+          <details open  class="bg-light-gray" >
+              <summary id="sidebarToggleLink" onclick="module_uiLib.default.navigation.sidebarToggleHandler()">
+            Menu
+              </summary>
+              <ul id="sidebarBody" class="list pl2 p-0 bg-yellow">
+              </ul>
+          </details>
+      </aside>
+      <main class="col p-3" role="main" data-pagefind-body>
+        
+<header class='border d-flex justify-content-between'>
+    <h1 id="Electronic Fund transfer">Electronic Fund transfer</h1>
+    
+    <a id="editLink" class="btn btn-primary noPrint"  href="https://github.com/vishvAsa/notes/edit/content/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer.md"><i class="fas fa-edit"></i></a>
+    
+</header>
+<article>
+  <aside id="toc_card" class="card border noPrint ">
+    <details id="toc_header">
+        <summary>What's in this page?</summary>
+      <div id="toc_body" class="p-0">
+        
+        <ul id="toc_ul" class="list p-0">
+        </ul>
+      </div>
+    </details>
+    <div id="progressBarDiv" class="row d-flex justify-content-center">
+      🐎💪<progress id="progressLoading" value="0" max="100"> 32% </progress>
+    </div>
+  </aside>
+  <div id="post_content">
+  <h2 id="ach">ACH</h2>
+<p>With ACH (Automatic clearing house), money transfer between banks is done electronically within a given country. They are commonly used to process direct deposits etc.. To use ACH, one needs to know the routing numbers/ ABA codes and the account numbers for the source and destination accounts.</p>
+<h3 id="reversal-availability">Reversal/ availability</h3>
+<p>The payer’s bank also has the right to reverse the transfer within a few days (5 in USA) - so funds may not be immediately available for withdrawal.</p>
+<h3 id="us-charges">US charges</h3>
+<p>Chase, BoA: Free pull, $3 for a push (not for chase?). PayPal, ufcu: Free push/pull.</p>
+<h3 id="between-usa-and-india">Between USA and India</h3>
+<p>ACH to Indian bank branches and VISA cards is free if done through ICICI bank : they make money by using a favorable exchange rate.</p>
+<p>With ICICI, “Outward remittances” used to transfer money from India to USA: While it is free for NRI’s, for residents, ICICI charges the higher of 0.25% and Rs 1200 for such transfers. They can be done online.</p>
+<h2 id="wiring-money">Wiring money</h2>
+<p>Suppose two banks have reciprocal accounts with each other: then, by sending a message with account and settlement information, they send money. Even if the banks do not hold reciprocal information, they act through ’corresponding’/ intermediate banks.</p>
+<p>This is commonly used for international money transfers.</p>
+<h2 id="us-to-india">US to India</h2>
+<h3 id="current-comparison-2026-12-on-128477-usd">Current comparison (2026-12, on $128,477 USD)</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Route</th>
+					<th>INR proceeds</th>
+					<th>Notes / constraints</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Xoom</strong> <em>(2026-12-22, &ldquo;first time rate&rdquo;)</em></td>
+					<td><strong>₹1,18,97,523.00</strong></td>
+					<td><code>₹92.604/USD</code> blended vs <code>~₹92.46</code> live spot; watch <code>$50,000</code> per-transfer cap (verify whether promo rate applies beyond <code>$50K</code> / first transfer) and US address/income proof (<code>Ally</code> statement)</td>
+			</tr>
+			<tr>
+					<td><strong>Remitly</strong> <em>(2026-12-22)</em></td>
+					<td><strong>₹1,18,94,506.35</strong></td>
+					<td>First <code>$6,000</code> @ <code>₹93.21</code> promo + <code>$122,477</code> @ <code>₹92.55</code> (<code>₹92.58</code> blended vs <code>~₹92.46</code> live spot; <code>$0</code> Remitly/recipient fee; <strong>Wire transfer</strong> incurs <code>$20</code> Ally / <code>$15</code> Schwab domestic wire → <code>~₹1,18,92,654</code> net; delivers ~45 min once wired; watch US sender-address KYC / tier limits on <code>$100K+</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>Xe.com</strong> <em>(2026-12-22)</em></td>
+					<td><strong>₹1,18,80,036.93</strong></td>
+					<td><code>₹92.468/USD</code> — at live spot, <code>$0</code> transfer fee, handles full <code>$128.5K</code> without <code>$50K</code> split</td>
+			</tr>
+			<tr>
+					<td><strong>Xoom / Xe</strong> <em>(2026-12-21)</em></td>
+					<td><code>₹1,18,44,706</code> / <code>₹1,18,37,742.30</code></td>
+					<td>Earlier day quotes (<code>~₹92.14–₹92.19/USD</code>)</td>
+			</tr>
+			<tr>
+					<td><strong>Charles Schwab USD wire → IDFC FIRST (15p UCIC margin)</strong></td>
+					<td><strong>~₹1,18,52,000</strong> <em>(est. on 12-21/22 spot; after pushback from 30p)</em></td>
+					<td>Offered <strong>15 paise (<code>₹0.15/USD</code>)</strong> below Interbank Rate (down from initial 30p offer; NIL exchange fee, valid through FY-end <code>31-Mar-2027</code>), minus $15 Schwab wire + <code>~₹2,945</code> FX GST — <strong>requires pre-approved UCIC margin before sending</strong></td>
+			</tr>
+			<tr>
+					<td><strong>ICICI Money2India</strong> <em>(2026-12-21)</em></td>
+					<td><strong>₹1,18,19,884.00</strong></td>
+					<td><code>₹92.00/USD</code></td>
+			</tr>
+			<tr>
+					<td><strong>Charles Schwab USD wire → IDFC FIRST (Card Rate fallback)</strong></td>
+					<td><strong>~₹1,16,64,000</strong> <em>(est.)</em></td>
+					<td><code>₹90.82/USD</code> Card Rate (illustrative <code>₹90,79,555.24</code> net on <code>$100K</code> after <code>₹2,444.76</code> GST) — <strong>~₹1.7–2.3L worse</strong> if sent before UCIC margin is configured</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="amount-limits-direct-swift-vs-mto-inr-payout-rails">Amount limits: Direct SWIFT vs MTO INR-payout rails</h3>
+<ul>
+<li><strong>Direct inward SWIFT wire (AD-I bank-to-bank, e.g. Schwab → IDFC FIRST):</strong> <strong>No RBI or bank upper amount limit</strong> for personal inward remittances (IDFC FIRST Citizen&rsquo;s Charter confirms no upper/lower limit, subject to KYC/AML and purpose-code documentation).</li>
+<li><strong>MTO / RDA domestic INR-payout rails (Remitly, Wise, Xoom, Xe, etc.):</strong> Overseas money transfer operators that settle locally in INR via an Indian partner bank&rsquo;s domestic payout rail (RDA/Vostro/NEFT) commonly hit a <strong><code>₹2,00,00,000</code> (<code>₹2 crore</code>) per-transaction Indian bank cap</strong> (or lower provider caps, e.g. Xoom <code>$50,000</code>), and MTOs <strong>cannot split</strong> a submitted transfer on their end. Keep each MTO transfer strictly below <code>₹2,00,00,000</code> (split larger amounts into multiple tranches up front).</li>
+</ul>
+<h3 id="idfc-first-bank-inward-usd-wire-mechanics-confirmed-dec-2026">IDFC FIRST Bank inward USD wire mechanics (confirmed Dec 2026)</h3>
+<ul>
+<li><strong>STP &amp; pre-approved margin (critical):</strong> IDFC FIRST uses Straight Through Processing (STP) for retail inward remittances; manual deal booking on arrival is <strong>not</strong> available. The branch must obtain <strong>Preferential Rate Approval</strong> (e.g. <strong>15–30 paise/USD</strong> over IBR, confirmed valid through quarter/FY end once updated) and configure the margin against the customer&rsquo;s <strong>UCIC before</strong> the wire is initiated from the US — otherwise it auto-settles at the Card Rate (<code>₹90.82/USD</code> on 2026-12-22).</li>
+<li><strong>Fees &amp; FX GST:</strong> Exchange fee is <strong>NIL</strong> (₹300 waived), <strong>but</strong> Indian FX conversion GST (CGST Rule 32(2)(b): 18% of deemed value <code>₹5,500 + 0.1%</code> over ₹10L) still applies (<code>₹2,444.76</code> on <code>$100,000</code> at ₹90.82; <code>~₹2,945</code> on <code>$128,477</code> at ~₹92.31).</li>
+<li><strong>SWIFT, correspondents &amp; <code>OUR</code> vs <code>SHA</code>:</strong> SWIFT <code>IDFBINBBMUM</code>; official USD correspondents at <a href="https://www.idfcfirst.bank.in/personal-banking/forex/inward-remittance/bank-details">IDFC FIRST Inward Remittance</a> include <strong>Citibank N.A. (<code>CITIUS33XXX</code>, Nostro <code>36372551</code>)</strong>, <strong>JPMorgan Chase (<code>CHASUS33XXX</code>, Nostro <code>611925196</code>)</strong>, and <strong>Standard Chartered NY (<code>SCBLUS33</code>, Nostro <code>3582028744001</code>)</strong>.
+<ul>
+<li><strong><code>OUR</code> vs <code>SHA</code> (SWIFT Field 71A):</strong> With <strong><code>OUR</code></strong>, the sender pays all wire and intermediary/correspondent fees up front so 100% of principal arrives. Most US retail brokerages (e.g. Charles Schwab online at <code>$15</code>, phone <code>$25</code> — <strong>waived to <code>$0</code> for Schwab International Private Client accounts</strong>) default to <strong><code>SHA</code></strong> (shared), under which intermediary or receiving banks may still deduct charges (<code>~$15–$35</code>) in transit (routing via <strong>Citibank <code>CITIUS33XXX</code></strong>, Schwab&rsquo;s own USD clearing bank, minimizes extra hops; confirm any receiving deductions with the Indian bank).</li>
+</ul>
+</li>
+<li><strong>International wire timelines (US → India):</strong> Typically <strong>2–4 business days</strong> in practice (Schwab quotes <strong>2–7 business days</strong>): same-day dispatch before Schwab&rsquo;s afternoon ET cutoff (~4:00–5:30 PM ET, excluding US Fedwire/NYSE holidays), <strong>1–2 business days</strong> via the US correspondent to IDFC&rsquo;s Nostro (<code>+1</code> day if a <code>$100K+</code> transfer triggers US compliance screening), then <strong>same Indian business day</strong> once Disposal Instruction (DI) + purpose-code docs are submitted before FX cutoff. <em>(If pulling USD from Ally to Schwab via MoneyLink ACH first, add <strong>3–4 business days</strong> ACH settlement hold.)</em></li>
+<li><strong>Compliance, DI &amp; FIRA:</strong> Purpose code &amp; supporting documents per <a href="https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/account-opening/Retail-Inward-Remittance-Document-Checklist-v1.pdf">IDFC Retail Inward Remittance Checklist</a> (the branch typically asks the customer to pick the purpose code, e.g. <code>P0001</code> vs <code>P1307</code>, matching their supporting documents). Submit <strong>Disposal Instruction (DI)</strong> via IDFC Mobile App (<code>International Payments → Inward Remittance → Pending Transaction</code>) or branch email. <strong>FIRA</strong> is issued after credit completes.</li>
+<li><strong>Remitly practical notes (verified Dec 2026):</strong>
+<ul>
+<li><strong>Wire funding &amp; bank 2FA:</strong> For <code>$100K+</code> USD → INR transfers, Remitly requires <strong>Wire transfer</strong> funding (<code>$0</code> Remitly fee; domestic wire fee applies at sending US bank, e.g. <code>$20</code> Ally / <code>$15</code> Schwab or <code>$0</code> for Schwab International Private Client — subtract any wire fee so <code>Available − fee</code> covers it) and assigns a dedicated virtual Wells Fargo receiving account number (no extra memo/special delivery instruction required). Prefer <strong>Charles Schwab</strong> (<code>$0–$15</code>) over <strong>Ally Bank</strong> (<code>$20</code>) if you lack a <strong>non-VoIP US mobile number</strong> (Ally requires a non-VoIP US number for its outgoing-wire SMS verification link).</li>
+<li><strong>KYC statement hold:</strong> Remitly may request US address proof / current-month bank statement matching the sender profile address — pre-download your current-month statement before wiring, as an unsubmitted KYC hold can cause premature transfer closure.</li>
+</ul>
+</li>
+<li><strong>Takeaway vs Remitly/Xe/Xoom/Wise:</strong>
+<ul>
+<li><em>When Remitly/Xoom run promos (<code>2026-12-22</code>, spot <code>~₹92.46</code>):</em> <strong>Xoom (<code>₹1,18,97,523</code>)</strong>, <strong>Remitly (<code>₹1,18,94,506</code> / <code>~₹1,18,92,654</code> net after <code>$20</code> wire)</strong>, and <strong>Xe.com (<code>₹1,18,80,037</code>, <code>₹92.468/USD</code> with <code>$0</code> fee)</strong> beat IDFC&rsquo;s <code>15p</code> UCIC margin (<code>~₹1,18,56,000</code> net after <code>$15</code> wire + FX GST) by <strong>₹24,000–₹41,000</strong>.</li>
+<li><em>Without promos (<code>2026-12-24</code>, live spot <code>₹93.0007</code> on <code>$210K–$228K</code>):</em> <strong>IDFC <code>15p</code> UCIC (<code>₹92.8507</code> gross, <code>₹92.824</code> net after <code>$15</code> wire + <code>~₹4.3–4.6K</code> GST)</strong> slightly edges out <strong>Remitly standard (<code>₹92.743</code> → <code>₹92.737</code> net)</strong>, <strong>Western Union (<code>₹92.723</code> → <code>₹92.717</code> net)</strong>, and <strong>Wise (<code>₹93.0007 − ~0.334%</code> fee → <code>₹92.690</code> net)</strong> — <strong>only</strong> if written confirmation proves <code>15p</code> is live on UCIC before wiring. Note also that funds at Ally require moving to Schwab first (<code>$20</code> wire or 3–4 business-day ACH hold).</li>
+</ul>
+</li>
+</ul>
+<h3 id="provider-notes-migrated-from-seva-vikalpah-">Provider notes (migrated from <code>sevA-vikalpAH</code> <code>$$</code>)</h3>
+<ul>
+<li><strong>Rate benchmark:</strong> <a href="http://www.oanda.com/currency/converter/">OANDA currency converter</a> (interbank FX reference); older 5-way comparison chart/article: <a href="http://i.imgur.com/O44tXke.png">comparison PNG</a>, <a href="http://biz30.timedoctor.com/5-ways-send-money-offshore-workers-cheaper-paypal/">Time Doctor</a>.</li>
+<li><strong>Ally Bank:</strong> Does not offer an outgoing international wire transfer service; outgoing <strong>domestic</strong> wire transfers (<code>$20</code>) require a <strong>non-VoIP US mobile number</strong> to receive the SMS verification link (verified Dec 2026).</li>
+<li><strong>Xoom:</strong> Bank-to-bank transfer ~3 hours; fee-free above $1,000 when funded from a bank account (else $3; credit/debit card funding incurs $10 fee + cash-advance charges); transfers to business entities and charitable organizations are not allowed; legacy branch-coverage note (failed once, succeeded once with Punjab National Bank). <strong>Compliance/reactivation constraint (verified Dec 2026):</strong> Xoom Customer Compliance requires <strong>US address proof under the sender&rsquo;s own name</strong> and <strong>rejects VoIP phone numbers</strong>, so accounts restricted while abroad cannot be reactivated without relocating to the US.</li>
+<li><strong>ICICI Money2India:</strong> $2.00 fee for transfer amounts up to ₹50,000 (legacy note).</li>
+<li><strong>Western Union (WU):</strong> Bank-to-bank ~5 days; failed on a test transfer; ~0.003 exchange-rate spread observed (2016).</li>
+<li><strong>MoneyGram:</strong> $0 extra fees, 4–5 days (2 successful transactions in 2016); requires a valid US ID for bank-account funding, otherwise requires costly credit-card payment.</li>
+</ul>
+
+  </div>
+</article>
+
+
+        
+
+        
+
+
+
+    <aside class="card border noPrint" id="section-tree-item-economics_financial_services_banking_04_Deposit_account_services_Electronic_Fund_transfer_md">
+        <div class="card-title bg-light-gray border d-flex justify-content-between">
+            <a href="https://vishvAsa.github.io/notes/economics/financial_services/banking/04_Deposit_account_services/Electronic_Fund_transfer/">Electronic Fund transfer </a>
+            <a data-toggle="collapse" href="#section-tree-item-body-economics_financial_services_banking_04_Deposit_account_services_Electronic_Fund_transfer_md" role="button" aria-expanded="false" aria-controls="section-tree-item-body-economics_financial_services_banking_04_Deposit_account_services_Electronic_Fund_transfer_md" >…<i class="fas fa-caret-down" class="collapsed"></i> </a>
+        </div>
+        <nav id="section-tree-item-body-economics_financial_services_banking_04_Deposit_account_services_Electronic_Fund_transfer_md" class="card-body p-0 collapse">
+            
+            <li>draft: false</li>
+            
+            <li>iscjklanguage: false</li>
+            
+            <li>title: Electronic Fund transfer</li>
+            
+        </nav>
+    </aside>
+
+
+      </main>
+    </div>
+    <footer class="bg-yellow  p-1 noPrint" role="contentinfo">
+  
+
+  <div id="div_foot_nav_bar" class="row">
+    <a href="https://vishvAsa.github.io/notes/search"  class="btn btn-light btn-sm">🥽🔦</a>
+    <div class="row col  d-flex justify-content-center">
+      <div><a id="previousPageFoot" href="" class="btn btn-secondary">###<i class="fas fa-caret-left"></i></a></div>
+      <div ><a id="nextPageFoot" href="" class="btn btn-secondary"><i class="fas fa-caret-right"></i> ### </a></div>
+    </div>
+      <ul id="footer-bar-right-custom" class="list-group list-group-horizontal">
+      </ul>
+  </div>
+  <div id="div_footer_bar" class="container-fluid d-flex justify-content-between">
+    <a class="btn btn-secondary" href="https://github.com/vishvAsa/notes/issues/new" >
+      ✉️Contact
+    </a>
+    <a class="btn btn-secondary" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" loading="lazy" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a>
+    <div class="btn small border">
+      
+      <a href="https://github.com/vishvAsa/notes/actions/workflows/build.yml"><img loading="lazy" src="https://github.com/vishvAsa/notes/actions/workflows/build.yml/badge.svg"> Built </a> on 2026 Dec 26 11:18:00 UTC. (<a href="http://google.com/search?q=11%3a18%3a00%20UTC to IST">IST</a>)
+    </div>
+  </div>
+</footer>
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-33H08JSLQR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-33H08JSLQR');
+</script>
+
+  </body>
+  <script type='text/javascript'>
+    
+    if (window.module_uiLib && module_uiLib.onDocumentReadyTasks) {
+      module_uiLib.onDocumentReadyTasks();
+    }
+  </script>
+  
+</html>

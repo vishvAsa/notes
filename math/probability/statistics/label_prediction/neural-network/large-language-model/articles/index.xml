@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>&#43;Articles on Vishvas&#39;s notes</title>
+		<link>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/</link>
+		<description>Recent content in &#43;Articles on Vishvas&#39;s notes</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Aravind nArAyaNan</title>
+				<link>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/aravind-nArAyaNan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/aravind-nArAyaNan/</guid>
+				<description>&lt;h2 id=&#34;2026-hope&#34;&gt;2026 hope&lt;/h2&gt;&#xA;&lt;p&gt;Source: &lt;a href=&#34;https://x.com/random_walker&#34;&gt;TW&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;the-good-news&#34;&gt;The good news&lt;/h3&gt;&#xA;&lt;p&gt;We have enough evidence now to conclude that the shrill predictions of rapid, massive job loss were misplaced. Even in a field like software engineering where AI has been rapidly adopted, its effect has been to shift, not replace the role of the human (see the “decide-execute-deliver” framework&#xA;&lt;a href=&#34;https://normaltech.ai/p/why-ai-hasnt-replaced-software-engineers&#34;&gt;https://normaltech.ai/p/why-ai-hasnt-replaced-software-engineers&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;Similarly, the panic about what to major in is also misplaced. There will be enduring demand for computer science, philosophy, and just about everything else. (In fact, AI companies hiring philosophers has been a big recent trend.)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>RAM for AI workloads</title>
+				<link>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/ai-workload-ram/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/ai-workload-ram/</guid>
+				<description>&lt;p&gt;Source: &lt;a href=&#34;https://web.whatsapp.com/&#34;&gt;WhatsApp&lt;/a&gt; — kArtik (2026-12-25 21:25)&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;They have a lot of these 8-16GB RAM machines which are good enough for basic development and Excel type work. Should work for most small offices and businesses. But if you want to do AI workloads. 128GB RAM is the minimum. Ideally you want 256GB. That would let your run 500-700B param models quantized at Q2-Q4 entirely from memory&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>Resources</title>
+				<link>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/resources/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://vishvAsa.github.io/notes/math/probability/statistics/label_prediction/neural-network/large-language-model/articles/resources/</guid>
+				<description>&lt;h2 id=&#34;water&#34;&gt;Water&lt;/h2&gt;&#xA;&lt;p&gt;SAM ALTMAN 2026: “For every 38,000 ChatGPT queries, that is the same amount of water that is used in the production of a single almond in California.”&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
