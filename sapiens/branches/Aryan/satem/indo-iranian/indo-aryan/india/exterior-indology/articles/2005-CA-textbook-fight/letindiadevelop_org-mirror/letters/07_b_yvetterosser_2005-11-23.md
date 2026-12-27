@@ -5,7 +5,7 @@ title = "Yvette 4"
 
 
 Date: Wed, 23 Nov 2005 04:51:25 -0800 (PST)  
-From: Yvette Rosser, [yvetterosser@yahoo.com](https://web.archive.org/web/20110525205133/mailto:yvetterosser@yahoo.com)
+From: Yvette Rosser, yvetterosser [at] yahoo [dot] com
 
 Subject: Academic advisors on Hinduism for California textbooks
 

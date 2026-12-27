@@ -7,11 +7,8 @@ title = "Michael Danino"
 
 **Michel Danino**  
 INTERNATIONAL FORUM FOR INDIA'S HERITAGE  
-80 Swarnambika Layout  
-Ramnagar  
-COIMBATORE - 641 009  
-(Tamil Nadu) India  
-Email : [micheld@sify.com](https://web.archive.org/web/20110525204947/mailto:micheld@sify.com), [ifih@vsnl.net](https://web.archive.org/web/20110525204947/mailto:ifih@vsnl.net)
+Coimbatore (Tamil Nadu), India  
+Email: micheld [at] sify [dot] com, ifih [at] vsnl [dot] net
 
 Coimbatore (India),  
 23 November 2005

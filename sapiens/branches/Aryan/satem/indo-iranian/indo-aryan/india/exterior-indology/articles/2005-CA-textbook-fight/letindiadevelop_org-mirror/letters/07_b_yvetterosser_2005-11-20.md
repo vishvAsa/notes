@@ -2,7 +2,7 @@
 title = "Yvette 5"
 +++
 Date: Sun, 20 Nov 2005 18:37:55 -0800 (PST)  
-From: Yvette Rosser, [yvetterosser@yahoo.com](https://web.archive.org/web/20110525204634/mailto:yvetterosser@yahoo.com)
+From: Yvette Rosser, yvetterosser [at] yahoo [dot] com
 
 Subject: 6th Grade Social Studies Textbooks--approved edits To: Tom Adams, [tadams@cde.ca.gov](https://web.archive.org/web/20110525204634/mailto:tadams@cde.ca.gov)
 

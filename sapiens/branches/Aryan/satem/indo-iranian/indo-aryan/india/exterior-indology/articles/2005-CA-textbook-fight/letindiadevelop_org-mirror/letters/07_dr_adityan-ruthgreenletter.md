@@ -47,7 +47,7 @@ Therefore, as an academician and as a practicing Psychiatrist, I believe that th
 
 Let me implore you to be more sensitive and responsive towards the emotional and psycho-social developmental needs of the Hindu American children in California. You do have a tremendous responsibility on your shoulders in creating fairness in school textbooks. Let us together make sure that history and posterity appreciate your positive efforts in creating a just, fair and non-stigmatizing society.
 
-Should you have any further questions on this matter, please do not hesitate to contact me at my mobile 651-301-1077 or at my direct VAMC office telephone number (612-467-4938).
+Should you have any further questions on this matter, please do not hesitate to contact me.
 
 Yours truly,  
 \[Signature in the original sent\]
