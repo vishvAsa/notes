@@ -4,7 +4,7 @@ title = "Subrata Das — Comments on 6th/7th Grade Framework"
 
 > **Source**: [California-text-History-2015 — `2-6 Subrata Das.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/03%20May%208%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/2-6%20Subrata%20Das.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
-From: Subrata Das [mailto:subrata123@yahoo.com]
+From: Subrata Das [subrata123 [at] yahoo [dot] com]
 Sent: Friday, February 06, 2015 9:18 AM
 To: HSSframework
 Cc: Poorni Iyer
@@ -15,7 +15,7 @@ correct the situation.
 
 Sincerely,
 Subrata Das
-From: Poorni Iyer <visalam21@comcast.net>
+From: Poorni Iyer <visalam21 [at] comcast [dot] net>
 To: hssframework@cde.ca.gov
 Sent: Friday, February 6, 2015 8:50 AM
 Subject: Improper Treatment of India and Hinduism in Instructional Materials for California Students

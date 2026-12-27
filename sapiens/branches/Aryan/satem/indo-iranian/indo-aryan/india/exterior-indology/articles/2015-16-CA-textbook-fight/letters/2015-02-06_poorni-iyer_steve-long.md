@@ -4,7 +4,7 @@ title = "Poorni Iyer and Steve Long — Improper Treatment of Hinduism in 6th/7t
 
 > **Source**: [California-text-History-2015 — `2-6 Poorni Iyer and Steve Long.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/03%20May%208%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/2-6%20Poorni%20Iyer%20and%20Steve%20Long.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
-From: Poorni Iyer [mailto:visalam21@comcast.net]
+From: Poorni Iyer [visalam21 [at] comcast [dot] net]
 Sent: Friday, February 06, 2015 8:50 AM
 To: HSSframework
 Subject: Improper Treatment of India and Hinduism in Instructional Materials for California Students

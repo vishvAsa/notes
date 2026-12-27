@@ -7,15 +7,15 @@ title = "Arvind Kumar (CAPEEM) — References and Evidence on Knowledge Transmit
 REFERENCES AND EVIDENCE RELATED TO KNOWLEDGE TRANSMITTED FROM
 INDIA TO EUROPE DURING THE COLONIAL ERA AND OTHER PERIODS
 
----------- Forwarded message ---------From: Arvind Kumar <arvind.kumar@gmail.com>
+---------- Forwarded message ---------From: Arvind Kumar <arvind.kumar [at] gmail [dot] com>
 Date: Thu, Nov 13, 2014 at 9:06 AM
 Subject: References and evidence (including academic) for various points in our submission
 To: Tom Adams <tadams@cde.ca.gov>, IQC <IQC@cde.ca.gov>
 Cc: "Angel J. Barrett" <abarr5@lausd.net>, kbennett@santapaulaunified.org, Ed DSouza
-<edsouza@rialto.k12.ca.us>, Jose.dorado@sbcglobal.net, robert_foster@redlands.k12.ca.us,
+<edsouza@rialto.k12.ca.us>, Jose.dorado [at] sbcglobal [dot] net, robert_foster@redlands.k12.ca.us,
 lori.freiermuth@sweetwaterschools.org, Marlene Galvan <mgalvan@dinuba.k12.ca.us>,
-cbherrera@mac.com, Bill Honig <billhonig@comcast.net>, Jo Ann Isken <jisken1@gmail.com>,
-njmctygue@ucdavis.edu, drbrianmuller@gmail.com, Socorro Shiels <sshiels@srcs.k12.ca.us>,
+cbherrera [at] mac [dot] com, Bill Honig <billhonig [at] comcast [dot] net>, Jo Ann Isken <jisken1 [at] gmail [dot] com>,
+njmctygue@ucdavis.edu, drbrianmuller [at] gmail [dot] com, Socorro Shiels <sshiels@srcs.k12.ca.us>,
 spykerman_j@auhsd.us, culloa@oldadobe.org, lauryn.wild@sbcusd.com
 
 This mail provides references/evidence for points made earlier and it is not necessary to go through it

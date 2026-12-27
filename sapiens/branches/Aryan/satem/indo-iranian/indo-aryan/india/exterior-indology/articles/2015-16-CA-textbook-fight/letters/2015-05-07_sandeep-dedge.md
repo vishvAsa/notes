@@ -4,7 +4,7 @@ title = "Sandeep Dedge — Transmitting 204 Hindu Parents' Signed Letters"
 
 > **Source**: [California-text-History-2015 — `5-7 Sandeep Dedge.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/03%20May%208%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/5-7%20Sandeep%20Dedge.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
-From: Sandeep Bharat [mailto:svd.bharat@gmail.com]
+From: Sandeep Bharat [svd.bharat [at] gmail [dot] com]
 Sent: Thursday, May 07, 2015 12:19 PM
 To: Kenneth McDonald
 Subject: 204 Parents Signatures for 8th May- Dignity for Hinduism in CA Framework and Textbooks

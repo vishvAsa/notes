@@ -10,7 +10,7 @@ UBEROI FOUNDATION
 
 for RELIGIOUS STUDIES
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 

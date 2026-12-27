@@ -6,7 +6,7 @@ title = "Sarita D. Baswant — Letter to IQC"
 
 Sarita D. Baswant
 Cupertino, 20th Mar, 2016
-ritudeep@hotmail.com
+ritudeep [at] hotmail [dot] com
 To
 Instructional Quality Commission,
 Department of Education
@@ -63,4 +63,4 @@ sages is incorrect.
 
 Sincerely
 Sarita D. Baswant
-ritudeep@hotmail.com
+ritudeep [at] hotmail [dot] com

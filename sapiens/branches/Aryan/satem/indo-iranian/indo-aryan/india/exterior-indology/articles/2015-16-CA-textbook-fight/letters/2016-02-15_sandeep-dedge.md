@@ -5,7 +5,7 @@ title = "Sandeep Dedge — Specific Gaps in January 2016 Framework"
 > **Source**: [California-text-History-2016-02 — `2-17SandeepDedge.pdf`](https://archive.org/download/California-text-History-2016-02/2-17SandeepDedge.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2016-02))
 
 Sandeep Dedge
-sandeepvd@gmail.com
+sandeepvd [at] gmail [dot] com
 Sunnyvale, CA
 02/15/2016
 SUB: Specific Gaps in Your Latest (Jan 2016) Framework AND
@@ -81,4 +81,4 @@ bharatnatyam), architecture, and Sanskrit literature”
 
 Thank you
 Sandeep Dedge
-sandeepvd@gmail.com
+sandeepvd [at] gmail [dot] com

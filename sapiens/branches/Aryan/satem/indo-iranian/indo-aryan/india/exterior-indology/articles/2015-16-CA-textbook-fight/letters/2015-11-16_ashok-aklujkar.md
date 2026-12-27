@@ -13,7 +13,7 @@ To: Instructional Quality Commission
 c/o Thomas Adams, Executive Director 1430 N Street, Suite 3207 Sacramento, CA 95814
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 
 November 16, 2015
 

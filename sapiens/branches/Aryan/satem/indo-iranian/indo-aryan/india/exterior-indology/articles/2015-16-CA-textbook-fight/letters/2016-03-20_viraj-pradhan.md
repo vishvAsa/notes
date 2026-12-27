@@ -4,7 +4,7 @@ title = "Viraj Pradhan — What to Call Pre-British India"
 
 > **Source**: [California-text-History-2016-02 — `3-20VirajPradhan.pdf`](https://archive.org/download/California-text-History-2016-02/3-20VirajPradhan.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2016-02))
 
-From: Viraj Pradhan [mailto:viraj.pradhan07@gmail.com]
+From: Viraj Pradhan [viraj.pradhan07 [at] gmail [dot] com]
 Sent: Sunday, March 20, 2016 12:01 AM
 To: CFIRD
 Subject: What to call pre-British Empire India?

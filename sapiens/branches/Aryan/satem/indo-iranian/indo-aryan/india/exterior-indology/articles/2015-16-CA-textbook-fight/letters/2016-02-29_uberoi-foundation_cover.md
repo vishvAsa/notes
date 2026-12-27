@@ -34,7 +34,7 @@ Prof. Shiva G. Bajpai, Ph.D.
 Professor Emeritus of History
 Former Director, Asian Studies,
 California State University, Northridge
-bajpai.shiva@gmail.com
+bajpai.shiva [at] gmail [dot] com
 
 Acharya Arumuganathaswami
 Managing Editor

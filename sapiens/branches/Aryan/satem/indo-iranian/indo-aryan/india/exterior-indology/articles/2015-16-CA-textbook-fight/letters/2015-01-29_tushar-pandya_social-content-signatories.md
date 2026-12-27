@@ -10,7 +10,7 @@ Sent:
 To:
 Subject:
 
-tushar pandya <tusharpandyaus@yahoo.com>
+tushar pandya <tusharpandyaus [at] yahoo [dot] com>
 Thursday, January 29, 2015 9:02 PM
 HSSframework
 Signatory update on letter for applying standards for social content to Hindus and

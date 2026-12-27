@@ -5,7 +5,7 @@ title = "Virendra Shah — Comments on Latest Draft of HSS Framework"
 > **Source**: [California-text-History-2015 — `11-2 Virendra Shah.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/09%20Oct.%2020%20to%20Nov.%203%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/11-2%20Virendra%20Shah.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
 Mon 11/2/2015 4:40 PM
-JC FLAG CORP <jcflag@yahoo.com>
+JC FLAG CORP <jcflag [at] yahoo [dot] com>
 Comments on latest draft of the history-social science framework
 
 Dear Members of the Commission and Dr. Adams,

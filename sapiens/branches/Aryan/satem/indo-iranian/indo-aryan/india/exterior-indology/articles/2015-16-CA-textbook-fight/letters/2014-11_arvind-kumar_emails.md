@@ -38,7 +38,7 @@ October 20
 
 November 13
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Thursday, August 28, 2014 12:58 PMTo: Tom AdamsSubject: CDE document contains racist language
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Thursday, August 28, 2014 12:58 PMTo: Tom Adams Subject: CDE document contains racist language
 
 Dear Dr. Adams,
 
@@ -56,7 +56,7 @@ Please delete this section completely.
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Tuesday, September 09, 2014 10:05 AMTo: Tom AdamsSubject: Curriculum Framework document
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Tuesday, September 09, 2014 10:05 AMTo: Tom Adams Subject: Curriculum Framework document
 
 Dear Dr. Adams,
 
@@ -78,7 +78,7 @@ I would encourage you to attend the meeting of Instructional Quality Commission 
 
 Tom
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Tuesday, September 09, 2014 3:27 PMTo: Tom AdamsSubject: Re: Curriculum Framework document
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Tuesday, September 09, 2014 3:27 PMTo: Tom Adams Subject: Re: Curriculum Framework document
 
 Dear Dr. Adams,
 
@@ -100,7 +100,7 @@ Thank you,
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Wednesday, September 10, 2014 9:35 AMTo: abarr5@lausd.net; kbennett@santapaulaunified.org; edsouza@rialto.k12.ca.us; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; mgalvan@dinuba.k12.ca.us; cbherrera@mac.com; billhonig@comcast.net; jisken1@gmail.com; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; sshiels@srcs.k12.ca.us; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comCc: Tom AdamsSubject: Document for the Sep 17 meeting on History Social Science Curriculum
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Wednesday, September 10, 2014 9:35 AMTo: abarr5@lausd.net; kbennett@santapaulaunified.org; edsouza@rialto.k12.ca.us; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; mgalvan@dinuba.k12.ca.us; cbherrera [at] mac [dot] com; billhonig [at] comcast [dot] net; jisken1 [at] gmail [dot] com; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; sshiels@srcs.k12.ca.us; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Cc: Tom Adams Subject: Document for the Sep 17 meeting on History Social Science Curriculum
 
 Dear Commission members,
 
@@ -122,7 +122,7 @@ Thank you,
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, September 15, 2014 3:56 PMTo: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comCc: Tom AdamsSubject: Note on existing draft Standards document
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, September 15, 2014 3:56 PMTo: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Cc: Tom Adams Subject: Note on existing draft Standards document
 
 Dear IQC Members,
 
@@ -148,7 +148,7 @@ Thanks,
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Sunday, September 21, 2014 10:10 PMTo: Tom AdamsSubject: The two statements I read out - for the record
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Sunday, September 21, 2014 10:10 PMTo: Tom Adams Subject: The two statements I read out - for the record
 
 Dear Dr. Adams,
 
@@ -164,7 +164,7 @@ I urge you to change the draft before putting it out for review.The current draf
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, September 22, 2014 12:36 AMTo: Tom AdamsSubject: Question on experts
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, September 22, 2014 12:36 AMTo: Tom Adams Subject: Question on experts
 
 What is the target date to appoint experts and what is the process to hire them? Will you be hiring experts on Hinduism and India as well or leave it to the Commission members to make a judgment on the suggestions?
 
@@ -176,7 +176,7 @@ The document will going out for field review for 60 days. We are hoping that exp
 
 Tom
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, September 22, 2014 3:29 PMTo: Tom AdamsCc: IQCSubject: Re: Question on experts
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, September 22, 2014 3:29 PMTo: Tom Adams Cc: IQCSubject: Re: Question on experts
 
 Dear Dr. Adams,
 
@@ -194,7 +194,7 @@ From: Tom Adams Sent: Monday, September 22, 2014 3:49 PMTo: 'Arvind Kumar'Subjec
 
 When a document is sent out for public comment, anybody can comment on the document. As for the public comment period, it will end on November 25. After that, CDE will gather the comments and send them to the Commission for discussion December 18. The document is now available at http://www.cde.ca.gov/ci/hs/cf/hssfwforfieldreview.asp and the survey is available at http://surveys2.cde.ca.gov/s.asp?k=141114546680.
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, September 22, 2014 4:11 PMTo: Tom AdamsSubject: Re: Question on experts
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, September 22, 2014 4:11 PMTo: Tom Adams Subject: Re: Question on experts
 
 My question pertained to experts and comments that you actively solicit from them. We are fine with public comments that come up due to people noticing the document by themselves and sending in comments.
 
@@ -210,7 +210,7 @@ From: Tom Adams Sent: Monday, September 22, 2014 4:34 PMTo: 'Arvind Kumar'Subjec
 
 The LRDCs will have the same thing as on the CDE website. As for experts, that will depend upon who is available and willing to participate. CDE is not contracting with any experts. However, we will be letting people who were on the Framework Committee and supported the work of the Framework Committee of the field review.  Please keep in mind that we also inform from universities and colleges about the framework. All comments will be treated as public comments and all will be forwarded to the Commission. The Commission, specifically the History-Social Science Subject Matter Committee, will discuss public comments on December 18.
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, September 22, 2014 4:49 PMTo: Tom AdamsSubject: Re: Question on experts
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, September 22, 2014 4:49 PMTo: Tom Adams Subject: Re: Question on experts
 
 Thank you for your patience and my apologies for continuing the topic. One last email on the topic before I focus on informing the Commission members about the nature of "experts" who attacked Hindus last time.
 
@@ -228,7 +228,7 @@ From: Tom Adams Sent: Wednesday, September 24, 2014 12:48 PMTo: 'Arvind Kumar'Su
 
 The link in your email is to the original Curriculum Framework and Evaluation Criteria Committee. Participation of university professors is common in all subject areas and not particular to history-social science.
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Wednesday, October 01, 2014 7:18 AMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comSubject: CAPEEM's submission for the HSS Content Standards
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Wednesday, October 01, 2014 7:18 AMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Subject: CAPEEM's submission for the HSS Content Standards
 
 Dear IQC members, members of the SBE and Dr. Adams,
 
@@ -262,7 +262,7 @@ CAPEEM
 
  (cell)
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Wednesday, October 01, 2014 3:12 PMTo: Tom AdamsCc: IQCSubject: Re: CAPEEM's submission for the HSS Content Standards
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Wednesday, October 01, 2014 3:12 PMTo: Tom Adams Cc: IQCSubject: Re: CAPEEM's submission for the HSS Content Standards
 
 Thank you for the response. We want to add that the documents cover everything that we and other Hindus would want, and we have made room to accommodate even conflicting Hindu schools of beliefs so that no one feels left out, and so using the text in these submissions would actually be sufficient to please Hindus everywhere.
 
@@ -282,7 +282,7 @@ Once we send this in, we want to become quiet so IQC members can focus on their 
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Wednesday, October 15, 2014 9:08 AMTo: IQC; Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comCc: Tom AdamsSubject: 4 issues from last time with judge's ruling/CA law (for background)
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Wednesday, October 15, 2014 9:08 AMTo: IQC; Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Cc: Tom Adams Subject: 4 issues from last time with judge's ruling/CA law (for background)
 
 The four big issues in the last cycle were as follows. I request you to address them adequately. The law is cited in one case and the judge's ruling on the other cases in order to help you.
 
@@ -312,7 +312,7 @@ Note that CDE's experts first wrote a report in our favor discarding these theor
 
 -Arvind Kumar
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Sunday, October 19, 2014 9:37 PMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comSubject: CAPEEM is NOT a faith based group
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Sunday, October 19, 2014 9:37 PMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Subject: CAPEEM is NOT a faith based group
 
 We want to ensure that you have full information about CAPEEM.
 
@@ -330,7 +330,7 @@ Please ask all organizations which submit inputs to declare if they are faith ba
 
 -Arvind
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Monday, October 20, 2014 11:15 AMTo: Tom AdamsSubject: On input from faith based charities and places of worship
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Monday, October 20, 2014 11:15 AMTo: Tom Adams Subject: On input from faith based charities and places of worship
 
 Dear Dr. Adams,
 
@@ -352,7 +352,7 @@ From: Tom Adams Sent: Tuesday, October 21, 2014 12:26 PMTo: 'Arvind Kumar'Subjec
 
 CDE cannot limit public input. All comments received are forwarded to the IQC.
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com] Sent: Thursday, November 13, 2014 7:06 AMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.comSubject: References and evidence (including academic) for various points in our submission
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com] Sent: Thursday, November 13, 2014 7:06 AMTo: Tom Adams; IQCCc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net; robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan; cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com; Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com Subject: References and evidence (including academic) for various points in our submission
 
 This mail provides references/evidence for points made earlier and it is not necessary to go through it unless you need either evidence or new ideas for expanding the points in our submission.
 

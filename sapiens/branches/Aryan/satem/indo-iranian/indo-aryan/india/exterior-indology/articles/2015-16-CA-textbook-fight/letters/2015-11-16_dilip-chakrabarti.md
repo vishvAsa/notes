@@ -6,7 +6,7 @@ title = "Dr. Dilip K. Chakrabarti (with Uberoi Cover Letter) — Observations on
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 November 16, 2015
 To: Instructional Quality Commission

@@ -6,7 +6,7 @@ title = "Uberoi Foundation — Cover Letter (2014)"
 
 Dr. Shiva G. Bajpai, Director
 
-bajpai.shiva@gmail.com
+bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 
 To:

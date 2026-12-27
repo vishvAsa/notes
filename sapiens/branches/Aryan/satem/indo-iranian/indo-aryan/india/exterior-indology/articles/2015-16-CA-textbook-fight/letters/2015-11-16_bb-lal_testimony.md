@@ -7,7 +7,7 @@ title = "Prof. B. B. Lal (with Uberoi Cover Letter) — Expert Input on Dating o
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 November 16, 2015
 To: Instructional Quality Commission

@@ -19,12 +19,12 @@ FW: Expert testimony on caste
 Monday, December 01, 2014 11:43:51 AM
 Katz-Report-CV-Exhibits.pdf
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com]
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com]
 Sent: Monday, December 01, 2014 6:40 AM
 To: Tom Adams; IQC
-Cc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado@sbcglobal.net
+Cc: Angel J. Barrett; kbennett@santapaulaunified.org; Ed DSouza; Jose.dorado [at] sbcglobal [dot] net
 robert_foster@redlands.k12.ca.us; lori.freiermuth@sweetwaterschools.org; Marlene Galvan
-cbherrera@mac.com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller@gmail.com
+cbherrera [at] mac [dot] com; Bill Honig; Jo Ann Isken; njmctygue@ucdavis.edu; drbrianmuller [at] gmail [dot] com
 Socorro Shiels; spykerman_j@auhsd.us; culloa@oldadobe.org; lauryn.wild@sbcusd.com
 Subject: Expert testimony on caste
 

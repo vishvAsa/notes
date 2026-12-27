@@ -4,7 +4,7 @@ title = "HAF & Scholars (Juluri, Lamb, Long, McGraw, Rambachan, Sherma) — Lett
 
 > **Source**: [California-text-History-2015 — `4-21 Murali Balaji and Scholars.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/03%20May%208%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/4-21%20Murali%20Balaji%20and%20Scholars.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
-From: Murali Balaji [mailto:murali@hafsite.org]
+From: Murali Balaji [murali@hafsite.org]
 
 Sent: Tuesday, April 21, 2015 11:15 AM
 

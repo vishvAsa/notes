@@ -4,9 +4,9 @@ title = "Sanjiv Pimple — Letter to IQC"
 
 > **Source**: [California-text-History-2016-02 — `3-21SanjivPimple.pdf`](https://archive.org/download/California-text-History-2016-02/3-21SanjivPimple.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2016-02))
 
-From: Katina Oliphant [mailto:koliphant@cde.ca.gov]
+From: Katina Oliphant [koliphant@cde.ca.gov]
 Sent: Monday, March 21, 2016 4:15 PM
-To: sanjivpimple@gmail.com
+To: sanjivpimple [at] gmail [dot] com
 Subject: 2016-02181 Complaints
 Dear Sanjiv Pimple:
 Thank you for contacting the California Department of Education (CDE) regarding the update of the History-Social

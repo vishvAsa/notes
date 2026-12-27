@@ -43,7 +43,7 @@ Dr. Shiva
 and Acharya
 Bajpai
 Arumuganathaswami
-bajpai.shiva@gmail.com ar@hindu.org
+bajpai.shiva [at] gmail [dot] com ar@hindu.org
 Uberoid Foundation Institute for Curriculum Advancement
 
 Title / Position (Select all that apply)

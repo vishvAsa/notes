@@ -7,7 +7,7 @@ title = "Uberoi Foundation — Cover Letter on Edits to Draft Narrative (Oct 8, 
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 
 October 8, 2015

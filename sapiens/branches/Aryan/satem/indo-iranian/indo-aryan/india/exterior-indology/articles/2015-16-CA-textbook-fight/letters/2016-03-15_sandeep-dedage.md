@@ -6,7 +6,7 @@ title = "Sandeep Dedage — Two Questions to IQC Members (Mar 15, 2016)"
 
 Sandeep Dedage
 15 March, 2016.
-sandeepvd@gmail.com
+sandeepvd [at] gmail [dot] com
 SUB: Each member of Instructional Quality Commission- Only Two Questions.
 
 One question to each member of IQC.

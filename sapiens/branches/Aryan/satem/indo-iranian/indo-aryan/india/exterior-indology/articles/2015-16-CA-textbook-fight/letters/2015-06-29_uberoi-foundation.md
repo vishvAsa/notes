@@ -6,7 +6,7 @@ title = "Uberoi Foundation — Response to June 2015 Draft"
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 
 June 29, 2015

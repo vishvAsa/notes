@@ -41,7 +41,7 @@ Pandya
 
 E­mail (Required)
 
-tusharpandyaus@yahoo.com
+tusharpandyaus [at] yahoo [dot] com
 
 Organization Representing, if any
 

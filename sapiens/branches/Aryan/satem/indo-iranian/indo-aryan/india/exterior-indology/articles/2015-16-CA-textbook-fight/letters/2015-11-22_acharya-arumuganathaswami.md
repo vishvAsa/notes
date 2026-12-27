@@ -6,7 +6,7 @@ title = "Acharya Arumuganathaswami / Uberoi Foundation — Post-Hearing Letter (
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 November 22, 2015
 To: Instructional Quality Commission

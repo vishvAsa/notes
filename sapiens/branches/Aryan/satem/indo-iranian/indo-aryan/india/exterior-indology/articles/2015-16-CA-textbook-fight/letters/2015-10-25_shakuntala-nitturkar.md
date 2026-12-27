@@ -5,7 +5,7 @@ title = "Shakuntala Nitturkar — Input to History–Social Science SMC"
 > **Source**: [California-text-History-2015 — `10-25 Shakuntala Nitturkar.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/09%20Oct.%2020%20to%20Nov.%203%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/10-25%20Shakuntala%20Nitturkar.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
 Sun 10/25/2015 12:08 PM
-Shaku nitturkar snitturkar@gmail.com
+Shaku nitturkar snitturkar [at] gmail [dot] com
 Input to History–Social Science Subject Matter Committee, Instructional Quality Commission
 Dear Members of the History–Social Science Subject Matter Committee, Instructional Quality
 Commission

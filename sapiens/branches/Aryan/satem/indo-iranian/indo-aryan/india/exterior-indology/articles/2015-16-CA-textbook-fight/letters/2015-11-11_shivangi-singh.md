@@ -5,7 +5,7 @@ title = "Shivangi Singh — Request to Remove Inaccurate Content about Hindu Wom
 > **Source**: [California-text-History-2015 — `11-11 Shivangi Singh.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/10.%20Nov.%204-17%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/11-11%20Shivangi%20Singh.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
 Wed 11/11/2015 3:10 PM
-Shivangi Singh shivangisingh320@gmail.com
+Shivangi Singh shivangisingh320 [at] gmail [dot] com
 Request to Remove Inaccurate Content about Hindu Women
 
 Please put this request of mine, below, through to the Instructional Quality Commission. Thank you for your

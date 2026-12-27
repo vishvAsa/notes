@@ -40,4 +40,4 @@ Religion and Aging in the Indian Tradition (Albany, N. Y.: State University of N
 1989),
 Understanding karma in light of Paul Ricoeur's philosophical anthropology and hermeneutics
 (Charleston, SC: BookSurge, revised, paperback edition, 2007).
-Contact <Shrinivas.tilak@gmail.com>
+Contact <Shrinivas.tilak [at] gmail [dot] com>

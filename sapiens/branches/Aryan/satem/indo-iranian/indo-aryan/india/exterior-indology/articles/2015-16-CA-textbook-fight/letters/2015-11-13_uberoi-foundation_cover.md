@@ -7,7 +7,7 @@ title = "Uberoi Foundation — Cover Letter for IQC Meeting of Nov 19 (Nov 13, 2
 
 Dr. Shiva G. Bajpai, Director
 
-email: bajpai.shiva@gmail.com
+email: bajpai.shiva [at] gmail [dot] com
 INSTITUTE FOR CURRICULUM ADVANCEMENT
 November 13, 2015
 To: Instructional Quality Commission

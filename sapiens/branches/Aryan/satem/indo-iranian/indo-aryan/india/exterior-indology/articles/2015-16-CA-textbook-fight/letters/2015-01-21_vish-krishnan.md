@@ -13,7 +13,7 @@ Subject:
 Krishnan, Vish <vkrishnan@ucsd.edu>
 Wednesday, January 21, 2015 4:40 PM
 HSSframework
-hpvoc@yahoo.com
+hpvoc [at] yahoo [dot] com
 Place of Indian civilization and Hinduism in 7th grade World History
 
 Dr. Thomas Adams, Executive Director
@@ -42,5 +42,5 @@ Sincerely,
 Vish Krishnan, Sc. D.
 Professor and Endowed Chair, University of California, San Diego
 La Jolla CA 92093
-vk@ucsd.edu; krishnan@alum.mit.edu
+vk@ucsd.edu; krishnan [at] alum [dot] mit [dot] edu
 http://management.ucsd.edu/faculty/directory/krishnan/

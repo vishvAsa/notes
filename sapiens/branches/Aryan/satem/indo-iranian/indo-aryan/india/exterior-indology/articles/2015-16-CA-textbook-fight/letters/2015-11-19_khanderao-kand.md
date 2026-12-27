@@ -5,7 +5,7 @@ title = "Khanderao Kand — Forwarding Comments on CA Textbook Narratives"
 > **Source**: [California-text-History-2015 — `11-19 Khanderao Kand.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/12.%20Nov.%2019%20to%20Dec.%2018%202015%20Draft%20HSS%20Framework%20Public%20Comments%20Received/11-19%20Khanderao%20Kand.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
 Thu 11/19/2015 7:59 AM
-Khanderao Kand khanderao@yahoo.com
+Khanderao Kand khanderao [at] yahoo [dot] com
 Fw: Your comments on CA textbook's proposed narratives (at earliest)
 Dear Tom , Tracie Yee and Ken,
 As a continuation of our previous submission, I strongly object the following content

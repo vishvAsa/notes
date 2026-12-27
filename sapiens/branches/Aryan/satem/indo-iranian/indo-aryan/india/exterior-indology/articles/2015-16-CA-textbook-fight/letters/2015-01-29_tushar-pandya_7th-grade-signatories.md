@@ -10,7 +10,7 @@ Sent:
 To:
 Subject:
 
-tushar pandya <tusharpandyaus@yahoo.com>
+tushar pandya <tusharpandyaus [at] yahoo [dot] com>
 Thursday, January 29, 2015 9:03 PM
 HSSframework
 Signatory update on letter for Indian Civilization and Hinduism in 7th grade. 1/29/2015

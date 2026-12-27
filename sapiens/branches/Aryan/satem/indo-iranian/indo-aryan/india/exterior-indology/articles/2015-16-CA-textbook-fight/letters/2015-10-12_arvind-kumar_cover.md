@@ -4,7 +4,7 @@ title = "Arvind Kumar (CAPEEM) — Cover E-mail to Commissioners (Oct 12, 2015)"
 
 > **Source**: [California-text-History-2015 — `10-12 Arvind Kumar Cover e-mail.pdf`](https://archive.org/download/California-text-History-2015/Draft%20History-Social%20Science%20Framework%20Public%20Comments%20Received%20%202014%20Dec%2018%20onwards/08%20Oct%207-19%202015%20Draft%20HSS%20Framework%20Additional%20Public%20Comments%20Received/10-12%20Arvind%20Kumar%20Cover%20e-mail.pdf) ([Archive.org item](https://archive.org/details/California-text-History-2015))
 
-From: Arvind Kumar [mailto:arvind.kumar@gmail.com]
+From: Arvind Kumar [arvind.kumar [at] gmail [dot] com]
 Sent: Monday, October 12, 2015 7:12 AM
 To: Bill Honig; Tom Adams; Jo Ann Isken; njmctygue@ucdavis.edu
 Subject: Comments as requested by Commissioner Honig

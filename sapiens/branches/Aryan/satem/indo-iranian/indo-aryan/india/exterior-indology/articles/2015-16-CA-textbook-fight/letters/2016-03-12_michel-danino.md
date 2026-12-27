@@ -8,8 +8,8 @@ Michel Danino
 Gues professor, IIT Gandhinagar
 
 (0)
-Email: micheldanino@gmail.com
-& michel_danino@yahoo.com
+Email: micheldanino [at] gmail [dot] com
+& michel_danino [at] yahoo [dot] com
 
 Coimbatore,
 12 March 2016
