@@ -20,7 +20,7 @@ With a crusader's zeal, he spared no efforts to purge the doctrines foreign to a
 
 His life was an incessant battle with antagonistic forces with affilictions, social obligations, philistine opposition, weak health and what is most inexhorable, finance. However his perseverance against all odds saw to the establishment of Adhyatma Prakasha Karyalaya.
 
-He was a prolific writer having authored over two hundred books on Vedanta in Kannada, Sanskrit and English.
+He was a prolific writer having authored over two hundred books on Vedanta in Kannada, Sanskrit and English. See [Abhinava Śaṅkara (Kannada biography)](/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/sachchidAnandendraH/kn/abhinava-shankara/) and [works collection](/AgamaH_brAhmaH/shAnkara-darshanam/tattvam/sachchidAnandendraH/).
 
 ### श्रीधर-दुष्यन्तः
 - With his fluency in English, Hindi and Tamil, 
