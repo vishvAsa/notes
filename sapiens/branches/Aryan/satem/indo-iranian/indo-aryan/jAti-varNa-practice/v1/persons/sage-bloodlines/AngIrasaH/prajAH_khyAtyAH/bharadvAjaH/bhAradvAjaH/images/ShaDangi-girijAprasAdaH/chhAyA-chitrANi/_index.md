@@ -1,0 +1,6 @@
+---
+title: +छायाचित्राणि
+unicode_script: devanagari
+---
+
+{{< gallery dir="." figureClass="thumbnail">}}

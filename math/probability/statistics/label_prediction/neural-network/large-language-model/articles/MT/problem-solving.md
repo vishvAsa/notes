@@ -2,10 +2,14 @@
 title = "Problem solving"
 +++
 
+
+
 ## Non-math fields
 Source: [TW](https://x.com/blog_supplement/status/2131623690383077865)
 
 Despite the bloodbath in mathematics, I hear several people saying they see no evidence for AI dominance in their scientific fields. It is true it has not beaten good practitioners in several scientific fields. However, in most cases, those making these statements have not seen what a well-prompted and properly directed group of agents can do. They seem to be outclassing at least early graduate students across most fields. So it is not outrageous to extrapolate that they soon end up outclassing the rest of us. The implications of this cannot be missed.
+
+Experimental domains of biology and its branches like paleontology are hard to penetrate as of today, but there are clear examples of it outclassing experimental design of average PhD researchers even today.
 
 ## Holdouts
 Source: [TW](https://x.com/blog_supplement/status/2130904357633728795)

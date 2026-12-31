@@ -51,6 +51,8 @@ It is another fact many Jainas (earlier) might have had a ಹಾರುವ lineag
 
 
 ## Notable people
+vishvAsa's kin listed elsewhere.
+
 ### Scientists
 
 - [Raja Ramanna](/wiki/Raja_Ramanna "Raja Ramanna") (1925–2004), Indian [Physicist](/wiki/Physicist "Physicist"), Nuclear Scientist. Awarded [Padma Vibhushan](/wiki/Padma_Vibhushan "Padma Vibhushan") in 1975
