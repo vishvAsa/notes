@@ -1,0 +1,20 @@
++++
+title = "Sri Vagisha Brahmatantra Parakala Swami"
+unicode_script = "latin"
++++
+
+> **Source**: From [*Origin and History of Śrī Brahmatantra Svatantra Parakāla Maṭha*](/rAmAnujIyam/paramparA/venkaTa-nAtha-shAkhA/parakAla-shAkhA/articles/origin/).
+
+Sri Vāgheesha Brahmatantra Parakāla, a descendant of a renowned family of holy pandits, had, as the hereditary head of the Vidwat Sabha of Gadwal Samasthānam, early attracted the attention of Sri Krishna Brahmatantra during the days when the latter was at Vanaparthi. Added to his proficiency in Vyakaraṇa, which had earned for him [[44]] fame as a second Panini, this Acharya was equally well versed in all the Darsanas and by his versatility and varied talents was able to exercise a decisive voice in the concourse of Pandits anywhere. In addition to this, he possessed Yogic powers known only to a few of his acquaintances like Śrī Krishna Brahmatantra. 
+
+During the short period of twelve years (Virodhikrit to Krodhana) Śrī Krishṇarāja Wodeyar made three public visits to the Mutt in all formality. The first was on the occasion of the Annual Vidwat Sabha of Chaturmāsya and the last on the occasion of the installation of the image of Śrī Krishna Brahmatantra in the Brindavan. On the last occasion, His Highness the Mahārāja was accompanied by His Highness the Yuvaraja Śrī Kanteerava Narasimharaja Wodeyar. But the numerous private visits of His Highness were more fruitful inasmuch as they were long and had for their chief purpose the brief but close and authoritative study by His Highness of the fundamental tenets of the Visishtādwaita system of philosophy direct from his Acharya. At the earnest request of Her Highness, Śrī Mahāraṇi Vāņivilāsa, His Holiness more than once visited the Palace and gave Upadeśams to all the members of the Royal Family in regard to Bharaṇyasam, Thirumanthrārtham, etc. 
+
+Supreme simplicity, characteristic of this great Swāmi, like Mahatma Gandhi, attracted one and all to him. It may be mentioned that some Advaitic scholars even received Bharanyasam from the Swāmi. As an example of the Swami's sympathetic nature [[45 ]] may be mentioned the fact that when His Holiness Śrī Chandrasekhara Bharathi Swami of Sringeri was reported to be seriously suffering from some mental derangement, Śrī Vāgeesa successfully prayed to Śrī Hayagriva for the former's quick recovery and when he visited Mysore in the course of his "Dharma Digvijayam" Śrī Vageesa Brahmatantra Parakāla Swami sent a message of congratulations to the head of the Sringeri Jagadguru Peetham through his accredited agent. The memory of this Great Acharya is gratefully cherished by his numerous disciples and non-Sishyas, too, who had the privilege of studying the Sastras directly sitting at his blessed feet. 
+
+A remarkable attestation of the Swami's Yogic power was the fact that quite recently, when the grave of the Swami was opened for the removal of the earth after nearly twenty years with a view to filling it up afresh for the construction of the monument (Brindavan) over it, the Swami's body, Yogic pose, and all the articles buried with it were found intact, just as they were, at the time of the internment. Lest his Samadhi should be disturbed, no time was lost in covering up the receptacle and erecting the Mantapam over it. Such a Yogin was the great occupant of the Sri Brahmatantra Parakāla Mutt Peetham from 1912 to 1925. The funeral of this Swami was attended by all Government Officers and the Members of the Representative Assembly, which was in session at the time, and which was suspended as soon as the demise of the Swami was announced. 
+
+46 
+
+In accordance with the wish expressed during his life-time by His Holiness Śrī Krishna Brahmatantra to His Highness Śrī Krishnaraja Wodeyar and Śrī Mahārāņi Vāņivilāsa, the latter, much against the Acharya's own wishes, raised Śrī Rangacharya Swāmi to the position of the Raja Guru of Mysore on 15th October 1925 as "Śri Lakshmi Hayagriva Divya Paduka Sevaka Sreemad Abhinava Sri Ranganatha Brahmatantra Parakala Swami
+
+[[55]]
